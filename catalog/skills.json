@@ -46,6 +46,16 @@
         "product-init-market-validation",
         "product-init-orchestrator"
       ]
+    },
+    {
+      "id": "testing-quality",
+      "label": "测试与质量",
+      "description": "缺陷诊断、修复与专项验收",
+      "skills": [
+        "bugfix-orchestrator",
+        "bugfix-repair",
+        "bugfix-review-commit"
+      ]
     }
   ]
 }

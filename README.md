@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、产品界面与品牌官网设计、产品立项，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、产品界面与品牌官网设计、产品立项、缺陷修复与验收，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -23,6 +23,12 @@
 [product-init-orchestrator](skills/product-init-orchestrator/SKILL.md) 根据市场证据、已有约束和证据缺口给出立项或验证建议。只需分析给定访谈、编写访谈提纲或设计小范围实验时，可直接使用 [product-init-market-validation](skills/product-init-market-validation/SKILL.md)。
 
 在安装命令中使用 `--bundle product-init` 选择整组。安装和行为验证见[产品立项评测](evals/product-init/README.md)。
+
+## Bug 修复
+
+[bugfix-orchestrator](skills/bugfix-orchestrator/SKILL.md) 组织复现、修复和专项验收。只需定位或修复故障时，可单独使用 [bugfix-repair](skills/bugfix-repair/SKILL.md)。已有补丁可直接交给 [bugfix-review-commit](skills/bugfix-review-commit/SKILL.md) 验收；明确授权后才会执行本地提交。
+
+按下方安装步骤使用 `--bundle bugfix` 选择整组。用临时项目验证诊断、修复、只读验收及提交范围，见 [Bug 修复评测](evals/bugfix/README.md)。
 
 ## UI 设计
 

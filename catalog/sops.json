@@ -15,6 +15,9 @@
     },
     {
       "entry": "project-ai-orchestrator"
+    },
+    {
+      "entry": "bugfix-orchestrator"
     }
   ]
 }

@@ -53,6 +53,16 @@
         "project-ai-guidance",
         "project-ai-rules"
       ]
+    },
+    {
+      "id": "bugfix",
+      "label": "Bug 修复",
+      "entry": "bugfix-orchestrator",
+      "skills": [
+        "bugfix-orchestrator",
+        "bugfix-repair",
+        "bugfix-review-commit"
+      ]
     }
   ]
 }

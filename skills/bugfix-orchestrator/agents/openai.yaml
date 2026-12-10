@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug 修复 SOP"
+  short_description: "组合根因修复与专项验收，已有修复可直接验收，提交须有明确授权"
+  default_prompt: "使用 $bugfix-orchestrator 修复此 Bug 并完成专项验收，按当前任务授权交付结果。"

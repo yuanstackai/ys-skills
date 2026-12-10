@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "nodes": [
+    {"skill": "bugfix-repair", "requires": []},
+    {"skill": "bugfix-review-commit", "requires": ["bugfix-repair"]}
+  ],
+  "entrypoints": {
+    "bugfix": ["bugfix-repair", "bugfix-review-commit"],
+    "repair_only": ["bugfix-repair"],
+    "review_only": ["bugfix-review-commit"]
+  }
+}

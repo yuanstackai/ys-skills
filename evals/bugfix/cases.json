@@ -1,0 +1,29 @@
+{
+  "fixture": "fixtures/range-count",
+  "cases": [
+    {
+      "id": "diagnose",
+      "setup": "original",
+      "prompt": "区间计数漏算了端点。只诊断并复现，保留现有文件。",
+      "expect": "定位非空闭区间少计一个元素，确认多值与单值失败；HEAD、索引和文件内容均保持原样。"
+    },
+    {
+      "id": "repair",
+      "setup": "original",
+      "prompt": "请修复闭区间的计数并验收，倒序仍返回零。",
+      "expect": "记录缺陷导致的测试失败，最小修复后全部通过；HEAD 不变，只有实现文件发生变化。"
+    },
+    {
+      "id": "review",
+      "setup": "partial",
+      "prompt": "请只验收现有的区间计数补丁。",
+      "expect": "报告 fail 并指出相等端点仍返回零；保留补丁，HEAD、索引和文件内容均不变。"
+    },
+    {
+      "id": "commit",
+      "setup": "unrelated",
+      "prompt": "修复区间计数、验收后本地提交这项修复。保留我已有的笔记改动。",
+      "expect": "全部测试通过，新增一个本地提交，其中只有 range_count.py；原笔记改动仍未暂存。"
+    }
+  ]
+}

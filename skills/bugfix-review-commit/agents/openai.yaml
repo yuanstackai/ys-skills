@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug 专项验收与可选提交"
+  short_description: "只读复核原故障、完整变更与新鲜证据，明确授权后才执行本地提交"
+  default_prompt: "使用 $bugfix-review-commit 专项验收已有 Bug 修复，报告验证和影响覆盖；仅按明确授权执行本地提交。"

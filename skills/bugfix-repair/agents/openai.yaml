@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bug 根因修复"
+  short_description: "依据故障证据定位根因、核查影响，实施最小修复并给出回归证据"
+  default_prompt: "使用 $bugfix-repair 按本次请求调查缺陷、定位根因和影响；只诊断时不修改，获修复授权后实施最小修复并验证。"
