@@ -1,0 +1,4 @@
+interface:
+  display_name: "中央 Skills/SOP 全生命周期维护"
+  short_description: "统一查询与项目绑定，按任务组织原件变更、质量审查和退役恢复"
+  default_prompt: "使用 $skills-orchestrator 处理本次 Skills/SOP 查询、项目绑定、使用交接或维护任务，并按授权更新受影响的登记。"

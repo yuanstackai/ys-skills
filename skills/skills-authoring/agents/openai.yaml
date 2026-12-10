@@ -1,0 +1,4 @@
+interface:
+  display_name: "自管 Skill/SOP 编写"
+  short_description: "创建或重构高质量 Skill 文档，规范命名、触发与资源组织"
+  default_prompt: "使用 $skills-authoring 根据这些材料创建一个高质量 skill。"

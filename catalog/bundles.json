@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "bundles": [
+    {
+      "id": "skills",
+      "label": "中央 Skills 全生命周期维护",
+      "entry": "skills-orchestrator",
+      "skills": [
+        "skills-orchestrator",
+        "skills-evidence",
+        "skills-candidates",
+        "skills-authoring",
+        "skills-audit"
+      ]
+    }
+  ]
+}

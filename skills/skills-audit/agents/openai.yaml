@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill/SOP 质量审查"
+  short_description: "审查 Skill 是否符合最佳实践，输出分级问题与修复建议"
+  default_prompt: "使用 $skills-audit 审查这个 skill 是否符合最佳实践。"

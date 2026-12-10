@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "categories": [
+    {
+      "id": "agent-skill-management",
+      "label": "Agent 与 Skills",
+      "description": "Agent 规则、Skill 编写、安装与工作流",
+      "skills": [
+        "skills-audit",
+        "skills-authoring",
+        "skills-candidates",
+        "skills-evidence",
+        "skills-orchestrator"
+      ]
+    }
+  ]
+}

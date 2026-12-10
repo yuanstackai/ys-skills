@@ -1,0 +1,59 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "skill": "skills-evidence",
+      "requires": []
+    },
+    {
+      "skill": "skills-candidates",
+      "requires": []
+    },
+    {
+      "skill": "skills-authoring",
+      "requires": [
+        "skills-candidates"
+      ]
+    },
+    {
+      "skill": "skills-audit",
+      "requires": [
+        "skills-authoring"
+      ]
+    }
+  ],
+  "entrypoints": {
+    "常规创建或修改": [
+      "skills-candidates",
+      "skills-authoring",
+      "skills-audit"
+    ],
+    "证据候选提取": [
+      "skills-evidence"
+    ],
+    "现有资产审查": [
+      "skills-audit"
+    ],
+    "明确范围编写": [
+      "skills-authoring",
+      "skills-audit"
+    ],
+    "仅候选判断": [
+      "skills-candidates"
+    ],
+    "明确范围优化": [
+      "skills-authoring",
+      "skills-audit"
+    ],
+    "已授权原件退役": [
+      "skills-authoring",
+      "skills-audit"
+    ],
+    "授权临时回放": [
+      "skills-evidence",
+      "skills-candidates",
+      "skills-authoring",
+      "skills-audit"
+    ]
+  }
+}

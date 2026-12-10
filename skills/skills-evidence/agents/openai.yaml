@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 能力证据提取"
+  short_description: "从授权且脱敏的证据提出具名晋升候选，确认前不修改长期资产"
+  default_prompt: "使用 $skills-evidence 分析我提供的已脱敏证据，仅输出带候选 ID、范围与验证方式的晋升提案。"
