@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目 AI 能力建设"
+  short_description: "单层编排工具接入、指导资产建设与 AGENTS 优化，支持局部任务"
+  default_prompt: "使用 $project-ai-orchestrator 按本次授权规划或建设指定项目的 AI 能力，选择所需工具接入、指导资产建设与 AGENTS 优化。"

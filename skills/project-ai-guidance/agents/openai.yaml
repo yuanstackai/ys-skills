@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目 AI 指导资产维护"
+  short_description: "设计项目指导体系、首次规则资产，并维护章程与运行配置"
+  default_prompt: "使用 $project-ai-guidance 审查或维护指定项目的这项指导资产，按本次授权选择载体并验证。"

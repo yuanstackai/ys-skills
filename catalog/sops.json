@@ -12,6 +12,9 @@
     },
     {
       "entry": "product-init-orchestrator"
+    },
+    {
+      "entry": "project-ai-orchestrator"
     }
   ]
 }

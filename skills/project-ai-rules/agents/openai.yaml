@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目 AGENTS 规则优化"
+  short_description: "审查或优化已有 AGENTS 与直接引用规则，处理重复冲突及作用域"
+  default_prompt: "使用 $project-ai-rules 按本次授权审查或优化指定项目的现有 AGENTS 及直接引用规则，保留有效约束并验证。"

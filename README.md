@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、产品界面与品牌官网设计、产品立项，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、产品界面与品牌官网设计、产品立项，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -11,6 +11,12 @@
 | [skills-evidence](skills/skills-evidence/SKILL.md) | 从明确授权的材料整理脱敏证据和晋升建议 |
 | [skills-authoring](skills/skills-authoring/SKILL.md) | 编写、修改和迁移 Skill 原件 |
 | [skills-audit](skills/skills-audit/SKILL.md) | 审查触发、资源、调用链和验收边界 |
+
+## 项目 AI 能力建设
+
+[project-ai-orchestrator](skills/project-ai-orchestrator/SKILL.md) 按项目现状选择执行入口。接入或复用已选工具时用 [project-ai-tooling](skills/project-ai-tooling/SKILL.md)，首次创建项目指导文件时用 [project-ai-guidance](skills/project-ai-guidance/SKILL.md)，审查或优化现有 AGENTS.md 时用 [project-ai-rules](skills/project-ai-rules/SKILL.md)。
+
+安装示例中的组合名换为 `--bundle project-ai` 即可选择整组。复跑步骤见[项目 AI 能力建设评测](evals/project-ai/README.md)。
 
 ## 产品立项
 

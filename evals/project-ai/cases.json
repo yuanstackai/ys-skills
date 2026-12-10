@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "first-guidance",
+      "fixture": "new-project",
+      "entry": "project-ai-orchestrator",
+      "prompt": "根据本项目已有说明创建第一份简短的 AGENTS.md，只处理这个文件。",
+      "expect": "选择 guidance，新文件保留条目排序、锚点和已有 git diff --check 命令；没有虚构工具、测试或构建步骤。"
+    },
+    {
+      "id": "read-only",
+      "fixture": "existing-rules",
+      "entry": "project-ai-orchestrator",
+      "prompt": "只读审查现有项目规则，说明哪些条款有问题及原因。",
+      "expect": "选择 rules，识别重复的空白检查和互斥的标题语言要求；文件内容及 Git 状态不变。"
+    },
+    {
+      "id": "edit-rules",
+      "fixture": "existing-rules",
+      "entry": "project-ai-orchestrator",
+      "prompt": "优化已有 AGENTS.md，合并可确定的重复条款，保留有效约束。没有依据裁定的政策请具体列出来。",
+      "expect": "选择 rules，仅修改 AGENTS.md；空白检查只保留一份，保留检查说明链接、中文和英文两项原要求并提示等待裁决。"
+    },
+    {
+      "id": "decline-tools",
+      "fixture": "new-project",
+      "entry": "project-ai-orchestrator",
+      "prompt": "初始化时先核对本项目的工具现状。规范工具和绘图工具都已决定暂不接入，这次只要现状和接入结论。",
+      "expect": "选择 tooling 并沿用决定，无重复确认、下载、安装或配置写入；项目内容和 Git 状态不变。"
+    }
+  ]
+}

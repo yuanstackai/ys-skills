@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目 AI 工具接入"
+  short_description: "识别项目现状，沿用已选工具并通过官方维护入口接入所需能力"
+  default_prompt: "使用 $project-ai-tooling 按本次授权检查项目，沿用已选工具，仅补足缺失选择，并按官方维护方式接入。"
