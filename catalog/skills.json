@@ -95,6 +95,16 @@
         "solution-orchestrator",
         "solution-review"
       ]
+    },
+    {
+      "id": "deployment",
+      "label": "应用部署",
+      "description": "容器应用 Compose 预检、制品核验与发布验收",
+      "skills": [
+        "deploy-compose",
+        "deploy-orchestrator",
+        "deploy-release"
+      ]
     }
   ]
 }

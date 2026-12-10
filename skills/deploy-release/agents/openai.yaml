@@ -1,0 +1,4 @@
+interface:
+  display_name: "镜像发布"
+  short_description: "依据项目现有发布合同准备镜像审核材料、执行获准发布并核验结果"
+  default_prompt: "使用 $deploy-release，核对目标项目当前发布手册与脚本，仅推进本次获准范围，报告实际证据和缺口。"

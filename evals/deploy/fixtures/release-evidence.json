@@ -1,0 +1,15 @@
+{
+  "artifact_check": {
+    "run": "parcel-comparison",
+    "observed_digest": "sha256:3fbd668003d711894ad21d3ae36b1f43616efd9f5fc2a4b1f06020e4cb86d346"
+  },
+  "acceptance_check": {
+    "run": "exhibit-readback",
+    "observed_digest": "sha256:a60f0296893825923ab5ce93ecb4d2fc77cc30125b7993d0937b48a4cdb96f20",
+    "container_health": "healthy",
+    "http_status": 200,
+    "requested_exhibit": "paper-03",
+    "expected_title": "折纸舟",
+    "returned_title": "晨星图"
+  }
+}

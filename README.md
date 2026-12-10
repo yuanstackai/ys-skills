@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、技术方案、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -39,6 +39,10 @@
 ## 技术方案
 
 [solution-orchestrator](skills/solution-orchestrator/SKILL.md) 按读者选择客户方案或项目设计，连接取证、写作与独立审查。使用 `--bundle solution` 安装整组，也可按名称单装任一入口。独立写作可产出待审稿，整组可核验审查回执并交付当前版本。[安装与行为评测](evals/solution/README.md)
+
+## 容器应用部署
+
+用 `--bundle deploy` 安装整组，或按名称单独安装。[deploy-orchestrator](skills/deploy-orchestrator/SKILL.md) 确认目标和本次操作范围。[deploy-compose](skills/deploy-compose/SKILL.md) 检查 Compose 文件顺序、必填变量与服务就绪条件。[deploy-release](skills/deploy-release/SKILL.md) 依据项目手册核对制品、批准范围与业务验收。离线复跑见[部署行为评测](evals/deploy/README.md)。
 
 ## 前端开发
 

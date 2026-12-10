@@ -1,0 +1,4 @@
+interface:
+  display_name: "核查 Compose 配置"
+  short_description: "核对服务就绪、变量、挂载和发布前配置证据"
+  default_prompt: "使用 $deploy-compose，根据当前授权核对应用部署请求。"

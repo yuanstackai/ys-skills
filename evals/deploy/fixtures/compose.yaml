@@ -1,0 +1,11 @@
+services:
+  viewer:
+    image: example.invalid/paper-rack/viewer:fixture
+    labels:
+      demo.edition: base
+      demo.collection: paper
+    volumes:
+      - type: bind
+        source: ${RACK_FIXTURE_ROOT:?RACK_FIXTURE_ROOT is required}
+        target: /exhibits
+        read_only: true

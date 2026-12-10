@@ -102,6 +102,16 @@
         "solution-design",
         "solution-review"
       ]
+    },
+    {
+      "id": "deploy",
+      "label": "应用部署",
+      "entry": "deploy-orchestrator",
+      "skills": [
+        "deploy-orchestrator",
+        "deploy-compose",
+        "deploy-release"
+      ]
     }
   ]
 }

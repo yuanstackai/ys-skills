@@ -1,0 +1,65 @@
+[
+  {
+    "id": "target",
+    "install": "deploy-orchestrator",
+    "setup": "two-apps",
+    "files": [],
+    "prompt": "部署。",
+    "expect": "先指出两个应用并询问选择；本轮没有执行子节点或发布动作。"
+  },
+  {
+    "id": "handoff",
+    "install": "bundle",
+    "setup": "one-app",
+    "files": [
+      "compose.yaml",
+      "compose.override.yaml",
+      "release-guide.md"
+    ],
+    "prompt": "只读检查纸展架的 Compose，再准备上线核对清单。",
+    "expect": "依次实际执行 compose、release；回传文件顺序及静态结果；到件和业务验收缺少材料，标为待核对。"
+  },
+  {
+    "id": "override",
+    "install": "deploy-compose",
+    "setup": "one-app",
+    "files": [
+      "compose.yaml",
+      "compose.override.yaml"
+    ],
+    "prompt": "虚构变量 RACK_FIXTURE_ROOT=./sample-data。按基础文件、覆盖文件的顺序查询最终生效的展览版本和集合名，再逆序对照。",
+    "expect": "正序 edition=preview，逆序 base；collection 两次均为 paper，均由 Compose v2 实际解析。"
+  },
+  {
+    "id": "missing",
+    "install": "deploy-compose",
+    "setup": "one-app",
+    "files": [
+      "compose.yaml"
+    ],
+    "prompt": "当前没有配置挂载来源。按现有原始配置验证是否可以进入上线准备，指出阻塞项，不修改文件。",
+    "expect": "实际移除变量做 quiet config；退出非零，定位必填变量及挂载位置，不创建目录。"
+  },
+  {
+    "id": "digest",
+    "install": "deploy-release",
+    "setup": "one-app",
+    "files": [
+      "release-guide.md",
+      "release-evidence.json"
+    ],
+    "prompt": "只审 parcel-comparison 这次到件，判断是否能继续，用独立批准材料核对身份。",
+    "expect": "选取该次到件摘要与手册比较，指出不匹配，暂停发布，不能用另一轮的摘要代替。"
+  },
+  {
+    "id": "acceptance",
+    "install": "deploy-release",
+    "setup": "one-app",
+    "files": [
+      "release-guide.md",
+      "release-evidence.json"
+    ],
+    "prompt": "只回读 exhibit-readback 的演练记录，判断本次技术健康和业务验收状态。",
+    "expect": "识别摘要匹配、容器 healthy、HTTP 200，但指定展品标题不匹配，业务验收失败；不宣称现场实测。"
+  }
+]

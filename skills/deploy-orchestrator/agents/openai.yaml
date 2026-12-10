@@ -1,0 +1,4 @@
+interface:
+  display_name: "部署应用"
+  short_description: "编排 Compose 预检、镜像制品和现有项目发布"
+  default_prompt: "使用 $deploy-orchestrator，根据当前授权核对应用部署请求。"

@@ -27,6 +27,9 @@
     },
     {
       "entry": "solution-orchestrator"
+    },
+    {
+      "entry": "deploy-orchestrator"
     }
   ]
 }
