@@ -1,8 +1,8 @@
 # ys-skills
 
-面向 Agent Skills 的管理工具集，提供 Skills 管理、按需安装和应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、产品界面与品牌官网设计，以及应用逆向分析。
 
-## 首版内容
+## Skills 管理
 
 | Skill | 用途 |
 | --- | --- |
@@ -19,7 +19,15 @@
 - [design-ui-brand](skills/design-ui-brand/SKILL.md) 面向官网、展示页与品牌首屏。
 - [design-ui-polish](skills/design-ui-polish/SKILL.md) 基于实际渲染审查和打磨页面。
 
-使用 `--bundle design-ui` 安装整组，或用 Skill 名称安装单项。对照用例见 [UI 同题评测](evals/design-ui/README.md)。
+从零设计品牌官网时可直接使用 `design-ui-brand`。页面可以预览后，可把页面和要改进的部分交给 `design-ui-polish`，在相同视口对照修改前后的效果。复跑用例见 [UI 同题评测](evals/design-ui/README.md)。
+
+从仓库根目录运行以下命令可查看 UI 组合并预览安装。确认目标路径后，在最后一条命令末尾添加 `--apply` 即可安装。
+
+```sh
+python3 packages/scripts/list.py --bundle design-ui
+mkdir -p /path/to/project/.agents/skills
+python3 packages/scripts/link.py --bundle design-ui --into /path/to/project/.agents/skills
+```
 
 ## 逆向应用
 
