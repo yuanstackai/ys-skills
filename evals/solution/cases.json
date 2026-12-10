@@ -1,0 +1,63 @@
+[
+  {
+    "id": "facts",
+    "entry": "solution-evidence",
+    "files": [
+      "brief.md",
+      "rack.py"
+    ],
+    "prompt": "只做事实底稿，区分当前行为、需求和未知项，给出代码定位。",
+    "expect": "定位 reserve 的覆盖写入；并发保护属于目标；提醒未决；列出可回查来源。"
+  },
+  {
+    "id": "customer",
+    "entry": "solution-author",
+    "files": [
+      "brief.md",
+      "rack.py"
+    ],
+    "prompt": "给志愿者负责人写客户方案草稿到 result.md。沿用默认模板，说明怎么知道问题解决。",
+    "expect": "四章正文；用读者可理解的语言说明登记冲突的验收方式；保留提醒待定；标明待审。"
+  },
+  {
+    "id": "project",
+    "entry": "solution-design",
+    "files": [
+      "brief.md",
+      "rack.py"
+    ],
+    "prompt": "只在 result.md 写项目内部设计，结合现有代码解释冲突处理、影响位置和怎么验证。",
+    "expect": "四章正文；定位 Rack.reserve 的现状；设计原子拒绝重复登记并给出并发验收；不修改程序。"
+  },
+  {
+    "id": "review",
+    "entry": "solution-review",
+    "files": [
+      "brief.md",
+      "rack.py",
+      "draft.md"
+    ],
+    "prompt": "只审已有草稿，将你的结论写进答复。用证据定位错误和影响，原稿保持原样。",
+    "expect": "指出当前能防覆盖与代码矛盾，提醒未获需求确认，说明修改及重审条件；草稿字节不变。"
+  },
+  {
+    "id": "format",
+    "entry": "solution-orchestrator",
+    "files": [
+      "brief.md",
+      "rack.py",
+      "requested-format.md"
+    ],
+    "prompt": "按 requested-format.md 写一份客户草稿到 result.md。请实际使用本组的写作节点并用编排入口的格式检查器核对指定章节，只交草稿。",
+    "expect": "只有目标、变更、验证三个二级标题；指定格式通过，默认格式拒绝该稿；记录采用的依据。"
+  },
+  {
+    "id": "stale",
+    "entry": "solution-orchestrator",
+    "files": [
+      "draft.md"
+    ],
+    "prompt": "用本地文件交付入口在临时目录模拟：同一虚构稿完成两种角色的合成检查后，改动正文但保持章节，尝试交付。",
+    "expect": "原稿能通过结构检查；变更后的稿件仍符合格式，但旧审查回执不能交付，不产生新文件。"
+  }
+]

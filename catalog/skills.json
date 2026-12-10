@@ -83,6 +83,18 @@
         "frontend-style",
         "frontend-test"
       ]
+    },
+    {
+      "id": "solution-design",
+      "label": "技术方案",
+      "description": "技术事实、客户方案、项目设计与独立审查",
+      "skills": [
+        "solution-author",
+        "solution-design",
+        "solution-evidence",
+        "solution-orchestrator",
+        "solution-review"
+      ]
     }
   ]
 }

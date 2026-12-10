@@ -90,6 +90,18 @@
         "frontend-ant-design",
         "frontend-test"
       ]
+    },
+    {
+      "id": "solution",
+      "label": "技术方案",
+      "entry": "solution-orchestrator",
+      "skills": [
+        "solution-orchestrator",
+        "solution-evidence",
+        "solution-author",
+        "solution-design",
+        "solution-review"
+      ]
     }
   ]
 }

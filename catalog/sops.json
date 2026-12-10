@@ -24,6 +24,9 @@
     },
     {
       "entry": "frontend-orchestrator"
+    },
+    {
+      "entry": "solution-orchestrator"
     }
   ]
 }

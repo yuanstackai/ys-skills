@@ -1,0 +1,48 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "skill": "solution-evidence",
+      "requires": []
+    },
+    {
+      "skill": "solution-author",
+      "requires": [
+        "solution-evidence"
+      ]
+    },
+    {
+      "skill": "solution-design",
+      "requires": [
+        "solution-evidence"
+      ]
+    },
+    {
+      "skill": "solution-review",
+      "requires": []
+    }
+  ],
+  "entrypoints": {
+    "客户方案": [
+      "solution-evidence",
+      "solution-author",
+      "solution-review"
+    ],
+    "项目docs设计": [
+      "solution-evidence",
+      "solution-design",
+      "solution-review"
+    ],
+    "已有底稿编写": [
+      "solution-author",
+      "solution-review"
+    ],
+    "独立审查": [
+      "solution-review"
+    ],
+    "已有底稿项目设计": [
+      "solution-design",
+      "solution-review"
+    ]
+  }
+}
