@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 视觉审查与打磨"
+  short_description: "基于实际渲染定位和复核 UI 问题"
+  default_prompt: "使用 $design-ui-polish 审查或打磨指定页面，并提供可定位的视觉与交互证据。"

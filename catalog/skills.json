@@ -22,6 +22,17 @@
         "reverse-app-extract",
         "reverse-app-orchestrator"
       ]
+    },
+    {
+      "id": "ui-design",
+      "label": "UI 设计",
+      "description": "产品界面、品牌表达与视觉审查",
+      "skills": [
+        "design-ui-brand",
+        "design-ui-orchestrator",
+        "design-ui-polish",
+        "design-ui-visual"
+      ]
     }
   ]
 }

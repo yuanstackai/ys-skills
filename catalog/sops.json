@@ -6,6 +6,9 @@
     },
     {
       "entry": "reverse-app-orchestrator"
+    },
+    {
+      "entry": "design-ui-orchestrator"
     }
   ]
 }

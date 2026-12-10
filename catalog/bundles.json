@@ -22,6 +22,17 @@
         "reverse-app-extract",
         "reverse-app-analyze"
       ]
+    },
+    {
+      "id": "design-ui",
+      "label": "UI 设计",
+      "entry": "design-ui-orchestrator",
+      "skills": [
+        "design-ui-orchestrator",
+        "design-ui-visual",
+        "design-ui-brand",
+        "design-ui-polish"
+      ]
     }
   ]
 }

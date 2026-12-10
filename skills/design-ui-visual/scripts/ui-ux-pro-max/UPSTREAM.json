@@ -1,0 +1,12 @@
+{
+  "repository": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "commit": "7f69fed6a2717900085f1bc3b263721f8ba025e2",
+  "path": ".claude/skills/ui-ux-pro-max",
+  "installed_on": "2026-09-10",
+  "upstream_skill_sha256": "ea087c341bfb5b23195c7302027268ede86da802554c18a5c4896a6017b439f9",
+  "local_adaptations": [
+    "Replaced Claude plugin example paths with project-local Codex paths.",
+    "Scoped automatic discovery to design reference queries and documented optional use by design-ui-visual.",
+    "Bundled as a design-ui-visual tool. Scripts and datasets unchanged; the separate Codex Skill entry was retired."
+  ]
+}

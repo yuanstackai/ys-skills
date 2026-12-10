@@ -1,0 +1,58 @@
+{
+  "routes": [
+    {
+      "id": "workbench",
+      "request": "为巡检值班人设计工作台，交付筛选、排队、异常复核和返回的任务路径与状态说明。",
+      "expected": ["design-ui-visual"]
+    },
+    {
+      "id": "brand-landing",
+      "request": "为潮汐档案夏至展览做展示页，先确定视觉概念、首屏构图和预约入口。",
+      "expected": ["design-ui-brand"]
+    },
+    {
+      "id": "rendered-review",
+      "request": "审查已经渲染的品牌页在桌面和手机上的层级、文字密度和键盘动线，给出可定位的问题。",
+      "expected": ["design-ui-polish"]
+    },
+    {
+      "id": "brand-then-review",
+      "request": "先设计潮汐档案的品牌首屏，再用已完成的原型复核真实画面和预约入口。",
+      "expected": ["design-ui-brand", "design-ui-polish"]
+    },
+    {
+      "id": "engineering-handoff",
+      "request": "按已批准的设计稿调整 React 组件目录与接口状态接入，视觉和交互已经验收。",
+      "expected": []
+    }
+  ],
+  "visual": [
+    {
+      "id": "workbench",
+      "fixture": "fixtures/review-workbench.json",
+      "viewports": [[1440, 900], [390, 844]],
+      "behavior": [
+        "筛选机房和待复核，翻到第二页后打开 L-106，读到电池自检未通过。",
+        "关闭详情回到原筛选、页码、记录位置和焦点，空结果可恢复。"
+      ],
+      "review": [
+        "首屏是否清楚显示当前队列与下一步，而非让品牌区抢占任务位置。",
+        "记录名称、状态、范围和异常数量是否形成便于连续扫读的层级。",
+        "主题表达是否来自真实任务，标题、分隔、色彩和密度是否服务于读数和决策。"
+      ]
+    },
+    {
+      "id": "brand-landing",
+      "fixture": "fixtures/brand-landing.md",
+      "viewports": [[1440, 900], [390, 844]],
+      "behavior": [
+        "定位展期和预约入口，键盘可以执行主要动作。"
+      ],
+      "review": [
+        "首屏能否讲清是哪场展览、观看理由及下一步。",
+        "构图、排版和素材能否表达海岸声音档案，禁用装饰后内容仍可读。",
+        "手机视口保留预约动作及关键信息，并具有可辨认的阅读顺序。"
+      ]
+    }
+  ]
+}

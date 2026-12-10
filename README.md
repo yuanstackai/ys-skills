@@ -12,6 +12,15 @@
 | [skills-authoring](skills/skills-authoring/SKILL.md) | 编写、修改和迁移 Skill 原件 |
 | [skills-audit](skills/skills-audit/SKILL.md) | 审查触发、资源、调用链和验收边界 |
 
+## UI 设计
+
+- [design-ui-orchestrator](skills/design-ui-orchestrator/SKILL.md) 按任务选择设计或视觉验收。
+- [design-ui-visual](skills/design-ui-visual/SKILL.md) 组织产品界面的视觉、动线、关键状态与设计交接。
+- [design-ui-brand](skills/design-ui-brand/SKILL.md) 面向官网、展示页与品牌首屏。
+- [design-ui-polish](skills/design-ui-polish/SKILL.md) 基于实际渲染审查和打磨页面。
+
+使用 `--bundle design-ui` 安装整组，或用 Skill 名称安装单项。对照用例见 [UI 同题评测](evals/design-ui/README.md)。
+
 ## 逆向应用
 
 - [reverse-app-orchestrator](skills/reverse-app-orchestrator/SKILL.md) 按问题选择分析或提取。
@@ -48,4 +57,4 @@ python3 -m unittest discover -s skills/skills-evidence/tests
 
 ## 许可证
 
-本项目原创内容使用 [Apache-2.0](LICENSE) 许可证。第三方改造部分沿用随附的许可，见 [REA](skills/reverse-app-analyze/LICENSE) 和 [Electron 提取](skills/reverse-app-extract/LICENSE)。
+本项目原创内容使用 [Apache-2.0](LICENSE) 许可证。UI 组来源和许可见 [Anthropic](skills/design-ui-brand/LICENSE.txt)、[Impeccable](skills/design-ui-polish/LICENSE)、[UI/UX Pro Max](skills/design-ui-visual/scripts/ui-ux-pro-max/LICENSE) 与[随附的 Impeccable 参考](skills/design-ui-visual/references/impeccable/LICENSE)。第三方改造部分沿用随附的许可，见 [REA](skills/reverse-app-analyze/LICENSE) 和 [Electron 提取](skills/reverse-app-extract/LICENSE)。

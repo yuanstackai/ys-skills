@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 视觉与交互设计"
+  short_description: "设计或审查页面视觉、任务路径与关键状态，形成清晰设计交接"
+  default_prompt: "使用 $design-ui-visual 处理当前已确认范围，沿用项目规则与输入，交付结果、验证证据和未覆盖事项。"

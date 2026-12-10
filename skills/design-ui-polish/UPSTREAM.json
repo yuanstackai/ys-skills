@@ -1,0 +1,11 @@
+{
+  "repository": "https://github.com/pbakaus/impeccable",
+  "commit": "765eaf150c11e7460129e1d30643678d6eae55b2",
+  "path": ".agents/skills/impeccable",
+  "upstream_skill": "impeccable",
+  "license": "Apache-2.0",
+  "adaptations": [
+    "Renamed the Skill, updated directory references and scoped default routing to rendered UI review.",
+    "Kept upstream launcher names, version pin and binary checksum manifest."
+  ]
+}
