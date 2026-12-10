@@ -12,6 +12,16 @@
         "skills-evidence",
         "skills-orchestrator"
       ]
+    },
+    {
+      "id": "reverse-app",
+      "label": "逆向应用",
+      "description": "网页和应用的证据分析与 Electron 资源提取",
+      "skills": [
+        "reverse-app-analyze",
+        "reverse-app-extract",
+        "reverse-app-orchestrator"
+      ]
     }
   ]
 }

@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent Skills 的管理工具集，提供查询、候选判断、证据提取、编写、审查和按需安装。
+面向 Agent Skills 的管理工具集，提供 Skills 管理、按需安装和应用逆向分析。
 
 ## 首版内容
 
@@ -11,6 +11,14 @@
 | [skills-evidence](skills/skills-evidence/SKILL.md) | 从明确授权的材料整理脱敏证据和晋升建议 |
 | [skills-authoring](skills/skills-authoring/SKILL.md) | 编写、修改和迁移 Skill 原件 |
 | [skills-audit](skills/skills-audit/SKILL.md) | 审查触发、资源、调用链和验收边界 |
+
+## 逆向应用
+
+- [reverse-app-orchestrator](skills/reverse-app-orchestrator/SKILL.md) 按问题选择分析或提取。
+- [reverse-app-analyze](skills/reverse-app-analyze/SKILL.md) 依据 REA 证据解释网页功能、应用行为和版本差异。REA 通过独立安装或连接取得。
+- [reverse-app-extract](skills/reverse-app-extract/SKILL.md) 从获准检查的 Electron ASAR 提取资源和内嵌源映射。
+
+使用安装组合 `--bundle reverse-app` 选择这三个入口。复跑方式见[逆向评测](evals/reverse-app/README.md)。
 
 ## 安装
 
@@ -40,4 +48,4 @@ python3 -m unittest discover -s skills/skills-evidence/tests
 
 ## 许可证
 
-本项目使用 [Apache-2.0](LICENSE) 许可证。
+本项目原创内容使用 [Apache-2.0](LICENSE) 许可证。第三方改造部分沿用随附的许可，见 [REA](skills/reverse-app-analyze/LICENSE) 和 [Electron 提取](skills/reverse-app-extract/LICENSE)。

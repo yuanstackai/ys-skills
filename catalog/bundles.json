@@ -12,6 +12,16 @@
         "skills-authoring",
         "skills-audit"
       ]
+    },
+    {
+      "id": "reverse-app",
+      "label": "逆向应用",
+      "entry": "reverse-app-orchestrator",
+      "skills": [
+        "reverse-app-orchestrator",
+        "reverse-app-extract",
+        "reverse-app-analyze"
+      ]
     }
   ]
 }

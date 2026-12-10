@@ -1,0 +1,7 @@
+Source: https://github.com/JimLiu/baoyu-skills/tree/main/skills/baoyu-electron-extract
+Upstream license: https://github.com/JimLiu/baoyu-skills/blob/main/LICENSE
+Copyright (c) 2026 Jim Liu. The MIT permission notice is preserved in LICENSE.
+
+This adaptation is published as reverse-app-extract. The exact upstream import
+revision was not recorded. Local changes cover extraction scope, destination symlinks
+and malformed source maps. The license does not cover third-party extracted code.

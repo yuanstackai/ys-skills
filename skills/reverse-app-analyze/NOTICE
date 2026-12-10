@@ -1,0 +1,8 @@
+来源：morluto/rea，https://github.com/morluto/rea
+上游提交：9a82046b07244e62df22076b64ded05ff9abc5db
+上游 Skill：.agents/skills/reverse-engineer-anything/SKILL.md
+Copyright (c) 2026 morluto；MIT 许可全文保留在 LICENSE。
+
+本目录以 reverse-app-analyze 名称发布中文改造版。正文经过中文整理、范围收敛与按需参考拆分，
+具体基线与差异见 references/来源与维护.md。
+REA、分析引擎及被分析应用均未随本目录分发；各自许可及授权边界独立适用。

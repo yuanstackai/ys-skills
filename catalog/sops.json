@@ -3,6 +3,9 @@
   "sops": [
     {
       "entry": "skills-orchestrator"
+    },
+    {
+      "entry": "reverse-app-orchestrator"
     }
   ]
 }
