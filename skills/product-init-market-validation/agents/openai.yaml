@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品立项市场验证"
+  short_description: "在开发前核对客户痛点、实际行为与触达证据，设计有边界的验证实验"
+  default_prompt: "使用 $product-init-market-validation，根据目标客户与已有材料判断是否值得开展小范围验证；区分事实、推断与缺口，并给出符合实际周期的实验计划。"

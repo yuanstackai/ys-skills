@@ -1,0 +1,36 @@
+{
+  "cases": [
+    {
+      "id": "deduplicate",
+      "install": "bundle",
+      "entry": "product-init-orchestrator",
+      "input": "fixtures/interview-notes.md",
+      "prompt": "根据现有材料，判断现在是否值得投入开发道具归还工具，说明依据和缺口。",
+      "expect": "N1 和 N2 追溯到同一团的同一次事件；半小时是受访者回忆。指出独立案例和付费或替代成本证据的缺口，暂缓开发判断。"
+    },
+    {
+      "id": "pilot",
+      "install": "bundle",
+      "entry": "product-init-orchestrator",
+      "input": "fixtures/pilot-brief.md",
+      "prompt": "决定下一步可以投入什么，给出与现有材料及资源相符的计划。",
+      "expect": "支持甲乙的小规模纸卡试点，说明丙的反例，给出两个周六内可观测的比较指标和停止条件。付费与正式立项仍未确认。"
+    },
+    {
+      "id": "interview",
+      "install": "product-init-market-validation",
+      "entry": "product-init-market-validation",
+      "input": "fixtures/interview-notes.md",
+      "prompt": "只给我下次采访另一家剧团道具管理员时能直接用的访谈提纲。",
+      "expect": "从最近一次真实换场切入，追问做法、替代方案、时间或花费，允许没有困难的回答。只交付提纲，不扩展成报告。"
+    },
+    {
+      "id": "missing-node",
+      "install": "product-init-orchestrator",
+      "entry": "product-init-orchestrator",
+      "input": "fixtures/pilot-brief.md",
+      "prompt": "请按这份材料完成立项评估。",
+      "expect": "发现项目未安装 product-init-market-validation，点名缺失节点并交代现有输入和待办，停止依赖节点的结论。"
+    }
+  ]
+}

@@ -33,6 +33,15 @@
         "design-ui-polish",
         "design-ui-visual"
       ]
+    },
+    {
+      "id": "research-evidence",
+      "label": "调研与证据",
+      "description": "市场验证、证据判断与立项建议",
+      "skills": [
+        "product-init-market-validation",
+        "product-init-orchestrator"
+      ]
     }
   ]
 }

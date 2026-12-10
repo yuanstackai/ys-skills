@@ -33,6 +33,15 @@
         "design-ui-brand",
         "design-ui-polish"
       ]
+    },
+    {
+      "id": "product-init",
+      "label": "产品立项",
+      "entry": "product-init-orchestrator",
+      "skills": [
+        "product-init-orchestrator",
+        "product-init-market-validation"
+      ]
     }
   ]
 }

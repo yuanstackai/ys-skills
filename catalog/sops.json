@@ -9,6 +9,9 @@
     },
     {
       "entry": "design-ui-orchestrator"
+    },
+    {
+      "entry": "product-init-orchestrator"
     }
   ]
 }

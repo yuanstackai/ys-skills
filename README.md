@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、产品界面与品牌官网设计，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、产品界面与品牌官网设计、产品立项，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -11,6 +11,12 @@
 | [skills-evidence](skills/skills-evidence/SKILL.md) | 从明确授权的材料整理脱敏证据和晋升建议 |
 | [skills-authoring](skills/skills-authoring/SKILL.md) | 编写、修改和迁移 Skill 原件 |
 | [skills-audit](skills/skills-audit/SKILL.md) | 审查触发、资源、调用链和验收边界 |
+
+## 产品立项
+
+[product-init-orchestrator](skills/product-init-orchestrator/SKILL.md) 根据市场证据、已有约束和证据缺口给出立项或验证建议。只需分析给定访谈、编写访谈提纲或设计小范围实验时，可直接使用 [product-init-market-validation](skills/product-init-market-validation/SKILL.md)。
+
+在安装命令中使用 `--bundle product-init` 选择整组。安装和行为验证见[产品立项评测](evals/product-init/README.md)。
 
 ## UI 设计
 
@@ -66,3 +72,5 @@ python3 -m unittest discover -s skills/skills-evidence/tests
 ## 许可证
 
 本项目原创内容使用 [Apache-2.0](LICENSE) 许可证。UI 组来源和许可见 [Anthropic](skills/design-ui-brand/LICENSE.txt)、[Impeccable](skills/design-ui-polish/LICENSE)、[UI/UX Pro Max](skills/design-ui-visual/scripts/ui-ux-pro-max/LICENSE) 与[随附的 Impeccable 参考](skills/design-ui-visual/references/impeccable/LICENSE)。第三方改造部分沿用随附的许可，见 [REA](skills/reverse-app-analyze/LICENSE) 和 [Electron 提取](skills/reverse-app-extract/LICENSE)。
+
+产品立项的市场验证节点改造自 RALVY 的 `market-research-sprint`，保留其 [MIT 许可证及署名](skills/product-init-market-validation/LICENSE.txt)。

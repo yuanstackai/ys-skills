@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品立项 SOP"
+  short_description: "组织开发前市场验证，汇总证据与未覆盖项，形成可审阅立项建议"
+  default_prompt: "使用 $product-init-orchestrator，依据候选产品、目标客户和已有材料组织市场验证，交付有边界的立项建议与验证计划。"
