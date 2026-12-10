@@ -21,6 +21,9 @@
     },
     {
       "entry": "extract-knowledge-orchestrator"
+    },
+    {
+      "entry": "frontend-orchestrator"
     }
   ]
 }

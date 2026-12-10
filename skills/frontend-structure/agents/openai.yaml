@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端结构与依赖"
+  short_description: "按框架与项目规模整理目录、模块出口和依赖边界，验证增量迁移"
+  default_prompt: "使用 $frontend-structure 处理当前已确认范围，沿用项目规则与输入，交付结果、验证证据和未覆盖事项。"

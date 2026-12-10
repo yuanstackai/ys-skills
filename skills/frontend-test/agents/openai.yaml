@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端行为测试"
+  short_description: "用项目已有工具验证交互和可观察结果"
+  default_prompt: "使用 $frontend-test 为目标行为提供可运行的测试和验证结果。"

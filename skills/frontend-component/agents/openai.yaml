@@ -1,0 +1,4 @@
+interface:
+  display_name: "界面组件开发"
+  short_description: "按项目交互契约实现或审查组件"
+  default_prompt: "使用 $frontend-component 处理当前组件需求，并给出与任务相符的验证结果。"

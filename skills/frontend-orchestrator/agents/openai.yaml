@@ -1,0 +1,4 @@
+interface:
+  display_name: "开发前端"
+  short_description: "按项目需求协调结构、组件、样式和测试，交付可运行的前端界面"
+  default_prompt: "使用 $frontend-orchestrator 处理当前已确认范围，沿用项目规则与输入，交付结果、验证证据和未覆盖事项。"

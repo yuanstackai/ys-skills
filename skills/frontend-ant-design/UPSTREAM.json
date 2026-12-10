@@ -1,0 +1,10 @@
+{
+  "repository": "https://github.com/ant-design/antd-skill",
+  "commit": "e65d2d3da9a2a129885131f5aeffe2c9037f83cb",
+  "path": "skills/ant-design",
+  "upstream_skill_sha256": "819563d3ad887b5b2807704fe4116b12f7abca23d25de35bb54d724b33245508",
+  "local_adaptations": [
+    "Adapted component, theme and version guidance for project-specific decisions.",
+    "Official CLI lookup remains optional and uses the version available to the target project."
+  ]
+}

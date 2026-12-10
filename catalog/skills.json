@@ -69,6 +69,20 @@
         "extract-knowledge-orchestrator",
         "extract-knowledge-paper"
       ]
+    },
+    {
+      "id": "frontend-development",
+      "label": "前端开发",
+      "description": "React 项目梳理、组件、样式、组件库适配与测试",
+      "skills": [
+        "frontend-ant-design",
+        "frontend-blueprint-extract",
+        "frontend-component",
+        "frontend-orchestrator",
+        "frontend-structure",
+        "frontend-style",
+        "frontend-test"
+      ]
     }
   ]
 }

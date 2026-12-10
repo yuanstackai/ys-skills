@@ -1,0 +1,4 @@
+interface:
+  display_name: "React 前端规范提取"
+  short_description: "从现有 React 项目提取可追溯的架构与组件规范，区分观察、推断和未知"
+  default_prompt: "使用 $frontend-blueprint-extract 按项目允许的输出位置提取 React 前端规范，不读取私密资料或自动重构项目。"

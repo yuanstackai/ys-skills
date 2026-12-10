@@ -1,0 +1,9 @@
+{
+  "name": "print-room-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "vite build", "test": "node --test src/prints.test.js"},
+  "dependencies": {"react": "18.3.1", "react-dom": "18.3.1"},
+  "devDependencies": {"vite": "6.3.2"}
+}

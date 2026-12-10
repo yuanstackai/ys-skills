@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端样式工程"
+  short_description: "落实已确认设计的 Token、主题与响应式，控制样式边界和级联"
+  default_prompt: "使用 $frontend-style 处理当前已确认范围，沿用项目规则与输入，交付结果、验证证据和未覆盖事项。"

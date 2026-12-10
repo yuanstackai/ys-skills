@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -35,6 +35,12 @@
 [bugfix-orchestrator](skills/bugfix-orchestrator/SKILL.md) 组织复现、修复和专项验收。只需定位或修复故障时，可单独使用 [bugfix-repair](skills/bugfix-repair/SKILL.md)。已有补丁可直接交给 [bugfix-review-commit](skills/bugfix-review-commit/SKILL.md) 验收；明确授权后才会执行本地提交。
 
 按下方安装步骤使用 `--bundle bugfix` 选择整组。用临时项目验证诊断、修复、只读验收及提交范围，见 [Bug 修复评测](evals/bugfix/README.md)。
+
+## 前端开发
+
+[frontend-orchestrator](skills/frontend-orchestrator/SKILL.md) 可从已确认的设计出发组织 React 实现与验收，也可单独做现有项目的规范提取、模块整理、组件审查、样式实现、Ant Design 适配或行为测试。安装时选择 `--bundle frontend`。扫描器和单测随提取节点提供，安装与复跑步骤见[前端评测](evals/frontend/README.md)。
+
+Ant Design 节点保留固定来源版本与 MIT 许可。[Ant Design 来源](skills/frontend-ant-design/UPSTREAM.json) · [Ant Design 许可](skills/frontend-ant-design/LICENSE)
 
 ## UI 设计
 

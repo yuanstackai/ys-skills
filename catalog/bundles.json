@@ -76,6 +76,20 @@
         "extract-knowledge-apply",
         "extract-knowledge-ideas"
       ]
+    },
+    {
+      "id": "frontend",
+      "label": "前端开发",
+      "entry": "frontend-orchestrator",
+      "skills": [
+        "frontend-orchestrator",
+        "frontend-blueprint-extract",
+        "frontend-structure",
+        "frontend-component",
+        "frontend-style",
+        "frontend-ant-design",
+        "frontend-test"
+      ]
     }
   ]
 }
