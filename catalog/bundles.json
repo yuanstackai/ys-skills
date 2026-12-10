@@ -63,6 +63,19 @@
         "bugfix-repair",
         "bugfix-review-commit"
       ]
+    },
+    {
+      "id": "extract-knowledge",
+      "label": "提取知识点",
+      "entry": "extract-knowledge-orchestrator",
+      "skills": [
+        "extract-knowledge-orchestrator",
+        "extract-knowledge-digest",
+        "extract-knowledge-deepread",
+        "extract-knowledge-paper",
+        "extract-knowledge-apply",
+        "extract-knowledge-ideas"
+      ]
     }
   ]
 }

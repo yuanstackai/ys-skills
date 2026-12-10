@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、产品界面与品牌官网设计、产品立项、缺陷修复与验收，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -17,6 +17,12 @@
 [project-ai-orchestrator](skills/project-ai-orchestrator/SKILL.md) 按项目现状选择执行入口。接入或复用已选工具时用 [project-ai-tooling](skills/project-ai-tooling/SKILL.md)，首次创建项目指导文件时用 [project-ai-guidance](skills/project-ai-guidance/SKILL.md)，审查或优化现有 AGENTS.md 时用 [project-ai-rules](skills/project-ai-rules/SKILL.md)。
 
 安装示例中的组合名换为 `--bundle project-ai` 即可选择整组。复跑步骤见[项目 AI 能力建设评测](evals/project-ai/README.md)。
+
+## 知识提取
+
+[extract-knowledge-orchestrator](skills/extract-knowledge-orchestrator/SKILL.md) 根据材料和任务选择[快摘与群聊摘要](skills/extract-knowledge-digest/SKILL.md)、[精读](skills/extract-knowledge-deepread/SKILL.md)或[论文分析](skills/extract-knowledge-paper/SKILL.md)。已有笔记可直接交给[实践设计](skills/extract-knowledge-apply/SKILL.md)或[选题](skills/extract-knowledge-ideas/SKILL.md)。
+
+安装时使用 `--bundle extract-knowledge` 选择整组，也可按入口名单独安装。复跑步骤见[知识提取评测](evals/extract-knowledge/README.md)。群聊摘要使用随附的 [MIT 许可和上游署名](skills/extract-knowledge-digest/references/群聊摘要/来源说明.md)。
 
 ## 产品立项
 

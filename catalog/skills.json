@@ -56,6 +56,19 @@
         "bugfix-repair",
         "bugfix-review-commit"
       ]
+    },
+    {
+      "id": "knowledge-data",
+      "label": "知识与数据",
+      "description": "来源提炼、证据核对与知识应用",
+      "skills": [
+        "extract-knowledge-apply",
+        "extract-knowledge-deepread",
+        "extract-knowledge-digest",
+        "extract-knowledge-ideas",
+        "extract-knowledge-orchestrator",
+        "extract-knowledge-paper"
+      ]
     }
   ]
 }

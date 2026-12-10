@@ -18,6 +18,9 @@
     },
     {
       "entry": "bugfix-orchestrator"
+    },
+    {
+      "entry": "extract-knowledge-orchestrator"
     }
   ]
 }

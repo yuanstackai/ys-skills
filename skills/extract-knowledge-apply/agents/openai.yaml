@@ -1,0 +1,4 @@
+interface:
+  display_name: "读书应用教练"
+  short_description: "将阅读材料与用户情境转为一个可实践的应用，区分行为证据和假设"
+  default_prompt: "使用 $extract-knowledge-apply 按我的目标与时长把阅读材料转成应用或练习，保留未知，不默认保存文件。"
