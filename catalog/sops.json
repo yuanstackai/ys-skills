@@ -30,6 +30,9 @@
     },
     {
       "entry": "deploy-orchestrator"
+    },
+    {
+      "entry": "research-orchestrator"
     }
   ]
 }

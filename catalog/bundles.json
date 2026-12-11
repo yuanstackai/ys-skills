@@ -112,6 +112,19 @@
         "deploy-compose",
         "deploy-release"
       ]
+    },
+    {
+      "id": "research",
+      "label": "调研",
+      "entry": "research-orchestrator",
+      "skills": [
+        "research-orchestrator",
+        "research-topic-scout",
+        "research-source-search",
+        "research-browser-session",
+        "research-evidence-crawl",
+        "research-report-synthesis"
+      ]
     }
   ]
 }

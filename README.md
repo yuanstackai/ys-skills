@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、调研、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -35,6 +35,10 @@
 [bugfix-orchestrator](skills/bugfix-orchestrator/SKILL.md) 组织复现、修复和专项验收。只需定位或修复故障时，可单独使用 [bugfix-repair](skills/bugfix-repair/SKILL.md)。已有补丁可直接交给 [bugfix-review-commit](skills/bugfix-review-commit/SKILL.md) 验收；明确授权后才会执行本地提交。
 
 按下方安装步骤使用 `--bundle bugfix` 选择整组。用临时项目验证诊断、修复、只读验收及提交范围，见 [Bug 修复评测](evals/bugfix/README.md)。
+
+## 调研
+
+使用 `--bundle research` 安装六个入口，或按名称单独安装。[research-orchestrator](skills/research-orchestrator/SKILL.md) 可组织来源规划、正文核验与写作。已给定来源时可直接采集；已有合格证据时可直接成稿。来源发现支持免凭据的 Hacker News 检索和调用方提供的本地候选。安装、命令和行为用例见[调研评测](evals/research/README.md)。
 
 ## 技术方案
 

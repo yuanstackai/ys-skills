@@ -1,0 +1,6 @@
+{"url": "https://example.invalid/paper/fold", "title": "fold", "published_at": "2025-03-01T12:00:00Z", "access_method": "supplied-record", "evidence_level": "candidate_only"}
+{"url": "https://example.invalid/paper/fold?utm_source=copy", "title": "fold", "published_at": "2025-03-01T12:00:00Z", "access_method": "supplied-record", "evidence_level": "candidate_only"}
+{"url": "https://example.invalid/paper/older", "title": "older", "published_at": "2025-03-01T11:59:59Z", "access_method": "supplied-record", "evidence_level": "candidate_only"}
+{"url": "https://example.invalid/paper/undated", "title": "undated", "published_at": null, "access_method": "supplied-record", "evidence_level": "candidate_only"}
+{"url": "https://example.invalid/paper/later", "title": "later", "published_at": "2025-03-03T12:01:00Z", "access_method": "supplied-record", "evidence_level": "candidate_only"}
+{"url": "https://example.invalid/paper/pending", "title": "pending", "published_at": "2025-03-03T09:00:00Z", "access_method": "supplied-record", "evidence_level": "candidate_only"}

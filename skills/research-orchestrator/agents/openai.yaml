@@ -1,0 +1,4 @@
+interface:
+  display_name: 调研编排 SOP
+  short_description: 按实际来源范围编排查询、采集、综合与独立审校。
+  default_prompt: 先确定问题、来源范围和交付形式，再直接调度本流程所需 Skill；遵守已选项目门槛，记录证据、限制与独立审校结果。

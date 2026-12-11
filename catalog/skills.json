@@ -41,10 +41,16 @@
     {
       "id": "research-evidence",
       "label": "调研与证据",
-      "description": "市场验证、证据判断与立项建议",
+      "description": "来源发现、证据核验、报告综合与立项验证",
       "skills": [
         "product-init-market-validation",
-        "product-init-orchestrator"
+        "product-init-orchestrator",
+        "research-browser-session",
+        "research-evidence-crawl",
+        "research-orchestrator",
+        "research-report-synthesis",
+        "research-source-search",
+        "research-topic-scout"
       ]
     },
     {

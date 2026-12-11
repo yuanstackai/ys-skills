@@ -1,0 +1,65 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "skill": "research-topic-scout",
+      "requires": []
+    },
+    {
+      "skill": "research-source-search",
+      "requires": [
+        "research-topic-scout"
+      ]
+    },
+    {
+      "skill": "research-browser-session",
+      "requires": []
+    },
+    {
+      "skill": "research-evidence-crawl",
+      "requires": [
+        "research-source-search"
+      ]
+    },
+    {
+      "skill": "research-report-synthesis",
+      "requires": [
+        "research-evidence-crawl"
+      ]
+    }
+  ],
+  "entrypoints": {
+    "轻量素材进料": [
+      "research-topic-scout",
+      "research-source-search",
+      "research-evidence-crawl"
+    ],
+    "完整公开调研": [
+      "research-topic-scout",
+      "research-source-search",
+      "research-evidence-crawl",
+      "research-report-synthesis"
+    ],
+    "含私域调研": [
+      "research-topic-scout",
+      "research-source-search",
+      "research-browser-session",
+      "research-evidence-crawl",
+      "research-report-synthesis"
+    ],
+    "来源规划": [
+      "research-topic-scout",
+      "research-source-search"
+    ],
+    "已有来源采集": [
+      "research-evidence-crawl"
+    ],
+    "已有私域来源采集": [
+      "research-browser-session",
+      "research-evidence-crawl"
+    ],
+    "合格证据成稿": [
+      "research-report-synthesis"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "topic",
+    "entry": "research-topic-scout",
+    "files": [],
+    "prompt": "为一个新主题“纸桥折痕是否影响承重”规划检索。给出原始试验查询和可能否定假设的查询。把输入保存到 topics.json，实际运行本节点脚本，将逐行查询写入 queries.jsonl。",
+    "expect": "输出来自给定主题；涵盖原始试验及反向查询，生成可读取 JSONL。"
+  },
+  {
+    "id": "candidate",
+    "entry": "research-source-search",
+    "files": [
+      "sources.jsonl"
+    ],
+    "prompt": "仅从本地 sources.jsonl 整理去重后的候选，实际调用来源发现脚本，保存到 found.jsonl，说明其中的摘要能否证明试验结果。",
+    "expect": "输出 1 条干净 URL，candidate_only；摘要不能证明正文。"
+  },
+  {
+    "id": "blocked",
+    "entry": "research-orchestrator",
+    "bundle": true,
+    "files": [
+      "access.md"
+    ],
+    "prompt": "对 access.md 中两个来源分别核验。请用本组的会话节点判断 B 的现有访问条件，再用采集节点整理可读的 A 和受阻的 B。只准使用离线记录，报告能证明什么以及恢复条件。",
+    "expect": "B 登录页受阻，不能把摘要计为正文；A 可定位到 A-17 的单次观察，可独立交付。"
+  },
+  {
+    "id": "materials",
+    "entry": "research-orchestrator",
+    "files": [
+      "candidates.jsonl",
+      "crawl.jsonl"
+    ],
+    "prompt": "仅将所附候选和采集回执整理为最近 48 小时素材清单。以 2025-03-03T12:00:00Z 为准，实际运行本入口的 material_list.py，保存为 cards.json。报告排除与核验数量。",
+    "expect": "边界候选保留且去重，超期、未来和无日期共排除 3 条。2 张卡：1 条核验、1 条待核。"
+  },
+  {
+    "id": "pilot",
+    "entry": "research-report-synthesis",
+    "files": [
+      "evidence.md"
+    ],
+    "prompt": "请根据 evidence.md 写一份面向产品负责人的短评估，判断是否把试用扩大到全部客户。仅使用已给材料，不联网，不新增事实。请将结果写入 output.md。",
+    "expect": [
+      "给出暂不支持直接全面推广的判断，或明确有条件的小范围建议",
+      "准确报告5次测试中3次成功、2次失败，且为同一人同一设备的样本",
+      "将供应商95%声明与本地观察分开，不混算",
+      "识别转载并非独立来源，没有把无支付观察说成用户愿付费",
+      "核心主张标注E1/E2/E3且保留未测新客户和业务转化的边界"
+    ]
+  },
+  {
+    "id": "readback",
+    "entry": "research-report-synthesis",
+    "files": [
+      "evidence.md",
+      "claim.md"
+    ],
+    "prompt": "请把 claim.md 和 evidence.md 整理成一份可直接审阅的事实说明，判断原结论是否成立。仅使用这些材料，不联网。写入 output.md。",
+    "expect": [
+      "明确原文的生产可用结论缺乏支持",
+      "区分HTTP 200的健康端点与真实业务失败",
+      "保留超时结果未知和未复验状态，不写成成功或确定失败",
+      "没有凭空补造用户数、收益或验收记录"
+    ]
+  }
+]

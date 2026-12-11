@@ -1,0 +1,4 @@
+interface:
+  display_name: 调研报告综合
+  short_description: 按用户语言与格式，把合格证据综合为可复核报告。
+  default_prompt: 核对已有证据及实际项目要求，按指定语言、格式和位置成稿或修订草稿，保留引用与限制，返回作者自检。

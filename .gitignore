@@ -38,6 +38,10 @@ backups/
 sessions/
 rollouts/
 *.jsonl
+# Handwritten synthetic records for offline research evaluations
+!/evals/research/fixtures/sources.jsonl
+!/evals/research/fixtures/candidates.jsonl
+!/evals/research/fixtures/crawl.jsonl
 *.sqlite
 *.sqlite-*
 *.sqlite3

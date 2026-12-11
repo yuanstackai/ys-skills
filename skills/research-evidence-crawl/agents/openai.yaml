@@ -1,0 +1,4 @@
+interface:
+  display_name: 调研证据采集
+  short_description: 把指定来源采集为可定位、可核对的研究证据。
+  default_prompt: 按本次来源与授权采集证据，核验正文、定位和支持范围；字段按实际工具与项目要求填写，缺会话交回调用方。

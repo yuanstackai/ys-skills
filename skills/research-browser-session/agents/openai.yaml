@@ -1,0 +1,4 @@
+interface:
+  display_name: 调研浏览器会话
+  short_description: 复用获准浏览器入口并核验目标正文与访问范围。
+  default_prompt: 沿用本次有效授权和可用会话；需要时由用户在可见页面登录，核验指定正文，返回入口、限制或恢复条件。
