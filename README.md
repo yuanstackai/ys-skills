@@ -115,11 +115,16 @@ mkdir -p /path/to/project/.agents/skills
 
 ## 验证
 
+从仓库根目录运行完整的本地测试。先按上文安装校验依赖，再为绘图测试安装 Pillow。确保 PATH 中的 `node` 支持直接运行 TypeScript（推荐 Node.js 24）。
+
 ```sh
-.venv/bin/python packages/scripts/doctor.py
-.venv/bin/python packages/scripts/render_categories.py --check
-.venv/bin/python -m unittest discover -s skills/skills-evidence/tests
+.venv/bin/python -m pip install Pillow
+.venv/bin/python packages/scripts/test.py
 ```
+
+入口先检查 Skill 目录和分类索引，再按目录发现 `packages/` 和 `skills/` 下的 Python 单测（`tests/test_*.py`）及 Node 单测（`*.test.js`、`*.test.mjs`、`*.test.cjs`、`*.test.ts`）。它也运行前端样本单测、技术方案安装与过期审查回放，以及 ASAR 离线预检。某组失败时继续运行其余组，最后列出失败组并返回非零退出码。测试框架报告的跳过项保留在各组输出中。
+
+需要模型、浏览器回执或人工判断的行为评测按各组 `evals/<组名>/README.md` 单独运行。Bug 修复样本刻意保留失败断言，用于验证修复过程。
 
 ## 在非 Codex 宿主使用
 
