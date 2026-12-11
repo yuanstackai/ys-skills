@@ -36,6 +36,9 @@
     },
     {
       "entry": "draw-orchestrator"
+    },
+    {
+      "entry": "x-orchestrator"
     }
   ]
 }

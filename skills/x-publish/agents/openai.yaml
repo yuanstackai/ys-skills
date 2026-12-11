@@ -1,0 +1,4 @@
+interface:
+  display_name: "发布 X 内容"
+  short_description: "起草 X 内容并按具体授权发布、回复或管理本人帖子，核对平台实际回读"
+  default_prompt: "使用 $x-publish 处理我的 X 内容，准备最终候选，并只执行已明确授权的具体动作。"

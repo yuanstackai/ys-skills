@@ -127,6 +127,20 @@
         "draw-orchestrator",
         "draw-vector-asset"
       ]
+    },
+    {
+      "id": "content-publishing",
+      "label": "内容与发布",
+      "description": "平台内容检索、分析、发布与互动",
+      "skills": [
+        "x-analysis",
+        "x-engagement",
+        "x-orchestrator",
+        "x-publish",
+        "x-read",
+        "x-search",
+        "x-timeline"
+      ]
     }
   ]
 }

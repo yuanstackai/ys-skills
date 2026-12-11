@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、调研、画图、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、调研、X 运营、画图、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -82,6 +82,10 @@ python3 packages/scripts/link.py --bundle design-ui --into /path/to/project/.age
 ## 画图
 
 [画图编排](skills/draw-orchestrator/SKILL.md)、[流程与关系图](skills/draw-diagram/SKILL.md)、[数据可视化](skills/draw-data-visualization/SKILL.md)、[SVG 矢量资产](skills/draw-vector-asset/SKILL.md)、[单幅插画](skills/draw-illustration/SKILL.md)、[知识漫画](skills/draw-knowledge-comic/SKILL.md)、[拼豆施工图](skills/draw-bead-pattern/SKILL.md)、[Codex 宠物](skills/draw-codex-pet/SKILL.md)、[图片压缩与转换](skills/draw-image-compress/SKILL.md)。安装完整组用 `--bundle draw`，单项安装使用对应入口名。绘图依赖随任务选择，安装组合只建立入口链接。详见[产物与验收](evals/draw/README.md)。
+
+## X 运营
+
+[x-orchestrator](skills/x-orchestrator/SKILL.md) 按任务选择[搜索](skills/x-search/SKILL.md)、[原帖读取](skills/x-read/SKILL.md)、[时间线](skills/x-timeline/SKILL.md)、[分析](skills/x-analysis/SKILL.md)、[发布](skills/x-publish/SKILL.md)或[互动](skills/x-engagement/SKILL.md)。安装整组选 `--bundle x`，也可按入口名单独安装。使用宿主已有的浏览器或客户端；账号、授权配置、草稿、帖子与回执保存在使用方的私有环境。发送内容须有对该稿件和动作的明确授权。[离线行为评测](evals/x/README.md)
 
 ## 安装
 

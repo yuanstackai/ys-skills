@@ -141,6 +141,20 @@
         "draw-codex-pet",
         "draw-image-compress"
       ]
+    },
+    {
+      "id": "x",
+      "label": "操作 X SOP 技能包",
+      "entry": "x-orchestrator",
+      "skills": [
+        "x-orchestrator",
+        "x-search",
+        "x-read",
+        "x-timeline",
+        "x-analysis",
+        "x-publish",
+        "x-engagement"
+      ]
     }
   ]
 }

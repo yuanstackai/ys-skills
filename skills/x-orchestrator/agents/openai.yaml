@@ -1,0 +1,4 @@
+interface:
+  display_name: "操作 X SOP"
+  short_description: "按指定会话组合 X 检索、读取、情报分析与具体授权的发布互动"
+  default_prompt: "使用 $x-orchestrator 按我的目标组合 X 操作，沿用已核账号和会话，交付来源或实际回读。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "检索 X 内容"
+  short_description: "按主题、账号和时间检索 X 内容，交付去重候选及可回查原帖链接"
+  default_prompt: "使用 $x-search 在 X 上检索我的主题，注明实际查询、来源与覆盖范围。"

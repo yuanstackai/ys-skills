@@ -1,0 +1,4 @@
+interface:
+  display_name: "管理 X 互动"
+  short_description: "按指定对象与授权管理 X 点赞、转帖、书签和关注状态，避免重复切换"
+  default_prompt: "使用 $x-engagement 对我指定的对象执行已授权的互动，先核状态，再操作并回读。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "分析 X 情报"
+  short_description: "基于已有 X 帖子比较产品、归纳观点或整理情报，逐项引用并说明缺口"
+  default_prompt: "使用 $x-analysis 分析我提供的 X 帖子证据，区分来源宣称、事实和推断。"
