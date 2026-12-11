@@ -1,0 +1,4 @@
+interface:
+  display_name: "应用逆向分析与重建"
+  short_description: "基于获准检查的应用产物调查功能、比对版本或追踪崩溃证据"
+  default_prompt: "使用 $reverse-app-analyze，基于获准检查的应用产物调查功能、比对版本或追踪崩溃证据。"

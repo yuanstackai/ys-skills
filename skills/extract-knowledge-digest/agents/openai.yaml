@@ -1,0 +1,4 @@
+interface:
+  display_name: "提取简明知识点"
+  short_description: "从文章、课件或群聊材料提取可定位的要点、日报或周报"
+  default_prompt: "使用 $extract-knowledge-digest，从文章、课件或群聊材料提取可定位的要点、日报或周报。"

@@ -90,8 +90,28 @@ def should_skip_message(text: str) -> bool:
     )
 
 
+def select_state_database(home: Path, filename: str | None) -> Path:
+    if filename is None:
+        candidates = sorted(
+            path.name for path in home.iterdir()
+            if re.fullmatch(r"state(?:_[0-9]+)?\.sqlite", path.name)
+            and path.is_file() and not path.is_symlink()
+        )
+        if not candidates:
+            raise ValueError("state database not found in selected source; specify --state-db FILE")
+        if len(candidates) > 1:
+            raise ValueError("multiple state databases found; select one with --state-db FILE")
+        filename = candidates[0]
+    if not filename.strip() or Path(filename).name != filename or filename in {".", ".."}:
+        raise ValueError("--state-db must be a filename inside --codex-home")
+    path = home / filename
+    if path.is_symlink() or not path.is_file():
+        raise ValueError("selected state database must be a regular file inside --codex-home")
+    return path
+
+
 def connect_readonly(path: Path) -> sqlite3.Connection:
-    uri = f"file:{path}?mode=ro"
+    uri = path.resolve().as_uri() + "?mode=ro"
     con = sqlite3.connect(uri, uri=True)
     con.row_factory = sqlite3.Row
     return con
@@ -270,6 +290,7 @@ def build_manifest_row(
 def main() -> int:
     parser = argparse.ArgumentParser(description="Export redacted Codex session manifest.")
     parser.add_argument("--codex-home", required=True, help="Explicitly authorized Codex data source.")
+    parser.add_argument("--state-db", metavar="FILE", help="Select a specific index filename inside --codex-home.")
     parser.add_argument("--limit", type=int, default=30, help="Number of recent threads to export.")
     scope = parser.add_mutually_exclusive_group(required=True)
     scope.add_argument("--cwd-contains", help="Only include threads whose cwd contains this literal text.")
@@ -318,15 +339,19 @@ def main() -> int:
         if unsafe:
             parser.error("private output must be an ordinary local file")
 
-    codex_home = Path(args.codex_home)
-    db_path = codex_home / "state_5.sqlite"
-    if not db_path.exists():
-        raise SystemExit("state database not found in selected source")
-
-    threads = load_threads(
-        db_path, args.limit, args.cwd_contains, args.include_archived, args.content_mode,
-        args.thread_id, args.cwd_exact,
-    )
+    try:
+        db_path = select_state_database(Path(args.codex_home), args.state_db)
+    except ValueError as error:
+        parser.error(str(error))
+    except OSError:
+        parser.error("cannot inspect the authorized data source")
+    try:
+        threads = load_threads(
+            db_path, args.limit, args.cwd_contains, args.include_archived, args.content_mode,
+            args.thread_id, args.cwd_exact,
+        )
+    except sqlite3.DatabaseError:
+        parser.error("cannot read the selected threads index; check its format and selected content mode")
     generated_at = datetime.now(timezone.utc).isoformat()
     aliases = PathAliases()
 

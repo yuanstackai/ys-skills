@@ -1,0 +1,4 @@
+interface:
+  display_name: "客户交付型技术方案编写"
+  short_description: "根据已核事实和设计依据撰写面向客户交付的技术方案或集成建议"
+  default_prompt: "使用 $solution-author，根据已核事实和设计依据撰写面向客户交付的技术方案或集成建议。"

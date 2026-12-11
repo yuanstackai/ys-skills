@@ -1,6 +1,6 @@
 ---
 name: draw-image-compress
-description: Compress or convert local static images to WebP, PNG, or JPEG. Use when the user asks to reduce image file size or convert image format; not for image generation, editing content, or publishing.
+description: 压缩本地静态图片，或在 WebP、PNG 和 JPEG 之间转码。输入为已有图片和用户要求的格式或体积。
 metadata:
   version: 1.56.1
   openclaw:

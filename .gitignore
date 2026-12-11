@@ -1,3 +1,22 @@
+# Keep datasets private except for the design catalogs maintained with these Skills.
+data/
+*.csv
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/data/
+/skills/design-ui-visual/scripts/ui-ux-pro-max/data/*
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/data/*.csv
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/data/*.json
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/data/stacks/
+/skills/design-ui-visual/scripts/ui-ux-pro-max/data/stacks/*
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/data/stacks/*.csv
+!/skills/design-ui-polish/scripts/data/
+/skills/design-ui-polish/scripts/data/*
+!/skills/design-ui-polish/scripts/data/*.csv
+!/skills/design-ui-polish/scripts/data/*.json
+
+# Synthetic test catalogs
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/scripts/tests/fixtures/catalogs/google-existing.csv
+!/skills/design-ui-visual/scripts/ui-ux-pro-max/scripts/tests/fixtures/catalogs/icons-curated.csv
+
 # Local environment and credentials
 .env
 .env.*
@@ -32,7 +51,6 @@ local/
 output/
 outputs/
 exports/
-data/
 artifacts/
 backups/
 sessions/
@@ -49,7 +67,6 @@ rollouts/
 *.db
 *.db-*
 *.log
-*.csv
 *.tsv
 *.xls
 *.xlsx

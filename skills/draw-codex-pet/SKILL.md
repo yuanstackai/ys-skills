@@ -1,6 +1,6 @@
 ---
 name: draw-codex-pet
-description: Use when creating, repairing, validating, or locally packaging a Codex v2 animated pet with nine animation rows and sixteen look directions. Supports character art, brand cues, and existing atlases; excludes real animals, standalone illustrations, and ChatGPT Work pet upload or activation.
+description: 制作、修复或本地打包 Codex v2 动画宠物，检查九行动画和十六向朝向。适用于角色素材和已有图集。
 ---
 
 # Codex Pet Create

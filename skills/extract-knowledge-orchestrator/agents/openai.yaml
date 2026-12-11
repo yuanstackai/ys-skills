@@ -1,0 +1,4 @@
+interface:
+  display_name: "提取知识点"
+  short_description: "根据材料和目标选择摘要、精读、论文提取、实验或选题路线"
+  default_prompt: "使用 $extract-knowledge-orchestrator，根据材料和目标选择摘要、精读、论文提取、实验或选题路线。"

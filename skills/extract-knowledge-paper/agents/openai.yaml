@@ -1,0 +1,4 @@
+interface:
+  display_name: "提取论文方法和结果"
+  short_description: "从论文或实验材料提取方法、样本、指标、限制及复现条件"
+  default_prompt: "使用 $extract-knowledge-paper，从论文或实验材料提取方法、样本、指标、限制及复现条件。"

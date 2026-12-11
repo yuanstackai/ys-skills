@@ -1,0 +1,4 @@
+interface:
+  display_name: "调研来源发现"
+  short_description: "从公开检索或授权材料发现候选，保留查询记录与待核正文清单"
+  default_prompt: "使用 $research-source-search，从公开检索或授权材料发现候选，保留查询记录与待核正文清单。"

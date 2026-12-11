@@ -1,0 +1,4 @@
+interface:
+  display_name: "画图编排"
+  short_description: "按图的用途选择制图工具，安排独立出图、组合交付或格式转换"
+  default_prompt: "使用 $draw-orchestrator，按图的用途选择制图工具，安排独立出图、组合交付或格式转换。"

@@ -1,6 +1,6 @@
 ---
 name: reverse-app-extract
-description: Extracts resources and JavaScript from any installed Electron app (`.asar` bundle), restoring original sources from `.js.map` files when available or formatting minified code with Prettier otherwise. Use when user wants to "extract Electron app", "decompile Electron", "get the source code of an app", "inspect app.asar", "看 Electron 应用源码", "提取 .asar", or asks how a desktop Electron app is built. Skips `node_modules` and supports both macOS and Windows.
+description: 检查获准分析的本地 Electron ASAR 包，提取资源，按随包 source map 还原源码。适用于用户指定的应用包或归档路径。
 metadata:
   version: 1.119.0
   maintenance: central-fork
@@ -11,7 +11,7 @@ metadata:
     requires:
       anyBins:
         - bun
-        - npx
+        - node
 ---
 
 # Electron 源码提取
@@ -32,7 +32,7 @@ Concrete `AskUserQuestion` references below are examples — substitute the loca
 
 ## Script Directory
 
-Scripts in `scripts/` subdirectory. `{baseDir}` = this SKILL.md's directory path. Resolve `${BUN_X}` runtime: use installed `bun`, or an installed Node.js 24 runtime that can run these TypeScript files. For `--dry-run`, Node.js 23.11 with built-in TypeScript stripping also works. Do not bootstrap Bun with `npx -y bun`. If no supported runtime is available for the requested operation, report the missing dependency. Replace `{baseDir}` and `${BUN_X}` with actual values.
+Scripts in `scripts/` subdirectory. `{baseDir}` = this SKILL.md's directory path. Choose the local TypeScript runtime for `${BUN_X}`: use installed `bun`, or an installed Node.js 24 runtime that can run these TypeScript files. For `--dry-run`, Node.js 23.11 with built-in TypeScript stripping also works. Do not bootstrap Bun with `npx -y bun`. If no supported runtime is available for the requested operation, report the missing dependency. Replace `{baseDir}` and `${BUN_X}` with actual values.
 
 | Script            | Purpose                                                                        |
 | ----------------- | ------------------------------------------------------------------------------ |
@@ -40,12 +40,7 @@ Scripts in `scripts/` subdirectory. `{baseDir}` = this SKILL.md's directory path
 
 ## When to use
 
-Use this skill whenever the user wants to look inside an installed Electron application or inspect its bundled code. Trigger phrases include:
-
-- "extract Electron app", "decompile this Electron app", "unpack app.asar"
-- "show me the source of <app>", "look inside <app>", "how is <app> built"
-- "get the source code of Codex / Cursor / Discord / Slack / VS Code / Notion / Obsidian / ChatGPT desktop"
-- "提取 Electron 应用", "看 <app> 的源码", "反编译 Electron", "解包 app.asar", "还原 source map"
+Use this entry when the user identifies a local Electron bundle or ASAR archive they are authorized to inspect and asks to extract its resources or restore sources from bundled maps.
 
 When selecting by app name, limit discovery to installation locations already in scope. Both **app name** (e.g., `Codex`) and **absolute path** (e.g., `/Applications/Codex.app`, a `.asar` file, or a Windows install dir) are accepted. The script handles discovery for both platforms.
 

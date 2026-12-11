@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术方案编排"
+  short_description: "组织技术方案的事实分析、设计编写与独立审查，核对交付条件"
+  default_prompt: "使用 $solution-orchestrator，组织技术方案的事实分析、设计编写与独立审查，核对交付条件。"

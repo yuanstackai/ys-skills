@@ -1,0 +1,4 @@
+interface:
+  display_name: "Electron 源码提取"
+  short_description: "从已授权的本地 Electron 归档提取资源并还原随包源码映射"
+  default_prompt: "使用 $reverse-app-extract，从已授权的本地 Electron 归档提取资源并还原随包源码映射。"

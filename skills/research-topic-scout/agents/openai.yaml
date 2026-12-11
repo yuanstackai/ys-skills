@@ -1,0 +1,4 @@
+interface:
+  display_name: "调研选题与查询"
+  short_description: "把调研问题展开为选题与正反查询，确定时间窗、来源和判断范围"
+  default_prompt: "使用 $research-topic-scout，把调研问题展开为选题与正反查询，确定时间窗、来源和判断范围。"

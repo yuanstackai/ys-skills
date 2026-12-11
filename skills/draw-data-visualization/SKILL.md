@@ -1,6 +1,6 @@
 ---
 name: draw-data-visualization
-description: Use when authoring OpenChart VizSpec or custom D3 data visualizations from authorized structured data, including charts, tables, networks, flows, maps, interactive stories and framework integration; not for data collection, PPT native objects, or standalone logo/icon design.
+description: 用已授权的结构化数据制作可核验的图表、网络图、地图或交互叙事，输出 OpenChart VizSpec、D3 或前端集成代码。
 metadata:
   source: https://github.com/tryopendata/skills/tree/main/plugins/openchart/skills/openchart
 ---

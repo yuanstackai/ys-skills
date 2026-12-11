@@ -1,0 +1,4 @@
+interface:
+  display_name: "制作单幅插画"
+  short_description: "根据主题、素材和构图要求制作或定向重绘单幅栅格插画"
+  default_prompt: "使用 $draw-illustration，根据主题、素材和构图要求制作或定向重绘单幅栅格插画。"

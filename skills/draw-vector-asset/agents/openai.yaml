@@ -1,0 +1,4 @@
+interface:
+  display_name: "制作 SVG 矢量资产"
+  short_description: "创建可编辑 SVG 图标与标志，检查文件结构及多尺寸预览"
+  default_prompt: "使用 $draw-vector-asset，创建可编辑 SVG 图标与标志，检查文件结构及多尺寸预览。"

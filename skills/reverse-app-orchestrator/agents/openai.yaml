@@ -1,0 +1,4 @@
+interface:
+  display_name: "逆向应用"
+  short_description: "按获准检查的应用产物及问题选择提取、分析或版本比较路线"
+  default_prompt: "使用 $reverse-app-orchestrator，按获准检查的应用产物及问题选择提取、分析或版本比较路线。"

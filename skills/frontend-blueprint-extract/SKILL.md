@@ -1,6 +1,6 @@
 ---
 name: frontend-blueprint-extract
-description: Use when extracting React frontend architecture, component conventions, routing, state, styling, testing, API-layer practices, design-system evidence, or reusable project norms from an existing frontend codebase.
+description: 从已有 React 项目提取可复用的前端规范，依据代码核对架构、组件、路由、状态、样式、接口层和测试约定。
 ---
 
 # React 前端规范提取

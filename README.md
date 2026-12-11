@@ -89,29 +89,43 @@ python3 packages/scripts/link.py --bundle design-ui --into /path/to/project/.age
 
 ## 安装
 
-需要 Python 3.10 或更新版本。进入仓库根目录，执行以下命令。对于支持 `.agents/skills` 的宿主，从项目发现目录开始验证。
+需要 Python 3.10 或更新版本。在仓库根目录创建虚拟环境，依赖安装到 `.venv`，也适用于实施 PEP 668 的系统 Python 环境。下面使用 macOS 和 Linux 的路径。
 
 ```sh
-python3 -m pip install -r packages/scripts/requirements-quality.txt
-python3 packages/scripts/doctor.py
-python3 packages/scripts/list.py --bundle skills
+python3 -m venv .venv
+.venv/bin/python -m pip install -r packages/scripts/requirements-quality.txt
+.venv/bin/python packages/scripts/doctor.py
+.venv/bin/python packages/scripts/list.py --bundle skills
 
 mkdir -p /path/to/project/.agents/skills
-python3 packages/scripts/link.py --bundle skills --into /path/to/project/.agents/skills
-python3 packages/scripts/link.py --bundle skills --into /path/to/project/.agents/skills --apply
+.venv/bin/python packages/scripts/link.py --bundle skills --into /path/to/project/.agents/skills
+.venv/bin/python packages/scripts/link.py --bundle skills --into /path/to/project/.agents/skills --apply
 ```
 
 `link.py` 默认预览。指定 `--apply` 才写入相对软链接，遇到同名冲突会报错。也可以指定一个 Skill 名称。安装后由宿主确认发现结果。
 
+### 按任务使用的可选依赖
+
+| 任务 | 所需工具 |
+| --- | --- |
+| Codex 宠物图集与验收 | 支持 Pillow 的工作区 Python。 |
+| 静态图片压缩或转码 | WebP 优先使用 `cwebp`，其次为 ImageMagick 或 Node 的 `sharp`。PNG/JPEG 在 macOS 可使用 `sips`，其他平台使用 ImageMagick 或 `sharp`。 |
+| 容器部署预检 | 核验 Compose 配置需要 Docker CLI 和 Compose v2。实际启动容器还需要可访问的 Docker 引擎及部署授权。 |
+| Electron 归档 | 本地 Bun 或支持直接运行 TypeScript 的 Node 24。实际解包使用 `npx` 调用 `@electron/asar`，格式化另用 Prettier。离线预览只需运行时。 |
+
 ## 验证
 
 ```sh
-python3 packages/scripts/doctor.py
-python3 packages/scripts/render_categories.py --check
-python3 -m unittest discover -s skills/skills-evidence/tests
+.venv/bin/python packages/scripts/doctor.py
+.venv/bin/python packages/scripts/render_categories.py --check
+.venv/bin/python -m unittest discover -s skills/skills-evidence/tests
 ```
 
-会话证据提取必须显式指定已获授权的数据源和范围。将任何导出保存到仓库之外。详情见 [Skills 维护规范](docs/维护规范.md)。
+## 在非 Codex 宿主使用
+
+使用宿主支持的方式发现或打开相应的 `SKILL.md`。查询、审查和编写可直接从目标项目开始。做证据提取时，提供已授权的脱敏项目材料或证据清单，例如两份脱敏验收记录。见 [skills-evidence 的证据入口](skills/skills-evidence/SKILL.md#选择证据来源)。
+
+有明确授权的 Codex 会话时，可使用[可选导出工具](skills/skills-evidence/references/codex-export.md)。导出文件放在仓库之外。
 
 ## 许可证
 

@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术方案证据分析"
+  short_description: "从授权资料与代码提取现状、需求和约束，保存可定位的方案证据"
+  default_prompt: "使用 $solution-evidence，从授权资料与代码提取现状、需求和约束，保存可定位的方案证据。"

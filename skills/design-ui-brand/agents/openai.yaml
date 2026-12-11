@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌网站视觉设计"
+  short_description: "为品牌官网、落地页和活动页面确定视觉概念、构图与排版"
+  default_prompt: "使用 $design-ui-brand，为品牌官网、落地页和活动页面确定视觉概念、构图与排版。"

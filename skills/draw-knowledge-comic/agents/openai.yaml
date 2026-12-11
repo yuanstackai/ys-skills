@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识漫画制作"
+  short_description: "把教学材料或历史叙事转成分镜、知识漫画页面及图片式 PDF"
+  default_prompt: "使用 $draw-knowledge-comic，把教学材料或历史叙事转成分镜、知识漫画页面及图片式 PDF。"

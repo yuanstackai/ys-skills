@@ -218,6 +218,50 @@ class ManifestScopeTests(unittest.TestCase):
             result = MODULE.main()
         return result, [json.loads(line) for line in output.getvalue().splitlines() if line.strip()]
 
+    def test_discovers_a_new_version_without_opening_unrelated_databases(self) -> None:
+        (self.home / "state_5.sqlite").rename(self.home / "state_12.sqlite")
+        (self.home / "logs_2.sqlite").write_bytes(b"unrelated")
+        _, rows = self.run_cli("--thread-id", "one")
+        self.assertEqual([row["thread_id"] for row in rows], ["one"])
+
+    def test_multiple_indexes_require_an_explicit_choice(self) -> None:
+        (self.home / "state_10.sqlite").write_bytes(b"unused")
+        with patch.object(MODULE, "load_threads") as load:
+            with self.assertRaises(SystemExit):
+                self.run_cli("--all-threads")
+            load.assert_not_called()
+        _, rows = self.run_cli("--state-db", "state_5.sqlite", "--thread-id", "two")
+        self.assertEqual([row["thread_id"] for row in rows], ["two"])
+
+    def test_explicit_nonstandard_filename_preserves_uri_characters(self) -> None:
+        # A literal percent is valid on both Windows and POSIX.
+        name = "custom%23index.db"
+        (self.home / "state_5.sqlite").rename(self.home / name)
+        _, rows = self.run_cli("--thread-id", "one", "--state-db", name)
+        self.assertEqual(len(rows), 1)
+
+    @unittest.skipIf(os.name == "nt", "creating a symlink may require Windows privileges")
+    def test_does_not_follow_a_database_symlink_outside_the_selected_home(self) -> None:
+        with tempfile.TemporaryDirectory() as external:
+            path = self.home / "state_5.sqlite"
+            target = Path(external) / "state.sqlite"
+            path.rename(target)
+            path.symlink_to(target)
+            for args in [(), ("--state-db", path.name)]:
+                with self.subTest(args=args), self.assertRaises(SystemExit):
+                    self.run_cli("--thread-id", "one", *args)
+
+    def test_missing_invalid_and_out_of_scope_databases_are_rejected(self) -> None:
+        (self.home / "state_5.sqlite").rename(self.home / "other.db")
+        for args in [(), ("--state-db", "../other.db"), ("--state-db", "missing.db"),
+                     ("--state-db", str(self.home / "other.db"))]:
+            with self.subTest(args=args), self.assertRaises(SystemExit):
+                self.run_cli("--thread-id", "one", *args)
+        self.assertFalse((self.home / "missing.db").exists())
+        (self.home / "state.sqlite").write_bytes(b"not a database")
+        with self.assertRaises(SystemExit):
+            self.run_cli("--thread-id", "one")
+
     def test_default_is_index_without_reading_messages(self) -> None:
         with patch.object(MODULE, "read_session_summary", return_value={"exists": False, "messages": []}) as read:
             result, rows = self.run_cli("--cwd-contains", "project-one")
