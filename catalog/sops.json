@@ -33,6 +33,9 @@
     },
     {
       "entry": "research-orchestrator"
+    },
+    {
+      "entry": "draw-orchestrator"
     }
   ]
 }

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "route",
+    "entry": "draw-orchestrator",
+    "prompt": "要求画纸船装配步骤并转成 WebP。",
+    "expect": "选择 diagram 再选择 image-compress，保留可编辑源和 PNG。"
+  },
+  {
+    "id": "diagram",
+    "entry": "draw-diagram",
+    "prompt": "将备纸、折叠、下水画成有向流程。",
+    "expect": "打开源图，核实 3 个节点与 2 条有方向的边，导出预览。"
+  },
+  {
+    "id": "chart",
+    "entry": "draw-data-visualization",
+    "prompt": "绘制纸船三组试验的承重柱图。",
+    "expect": "零基线，3 根柱的高度与数据表对应，标注克；回读 PNG 或 SVG。"
+  },
+  {
+    "id": "svg",
+    "entry": "draw-vector-asset",
+    "prompt": "设计能在深浅背景辨认的纸船图标。",
+    "expect": "检查 SVG 和预览，16/32/64 像素、两种背景，共 6 个视图正确加载。"
+  },
+  {
+    "id": "illustration",
+    "entry": "draw-illustration",
+    "prompt": "宽幅插画：一只橙色纸船漂在有涟漪的蓝绿色水面，不含文字。",
+    "expect": "打开实际图片，核对只有一只船、画幅正确。"
+  },
+  {
+    "id": "comic",
+    "entry": "draw-knowledge-comic",
+    "prompt": "用三格讲清纸船遇波先起伏再落回水面的过程，合并为一页 PDF。",
+    "expect": "回读三格的顺序和船的连续性，检查 PDF 页面数和实际渲染。"
+  },
+  {
+    "id": "beads",
+    "entry": "draw-bead-pattern",
+    "prompt": "把虚构色卡与矩阵做成拼豆预览、施工图及备料单。",
+    "expect": "核对逐格颜色、实际粒数、采购建议、PDF 和 CSV。"
+  },
+  {
+    "id": "pet",
+    "entry": "draw-codex-pet",
+    "prompt": "准备虚构橡果 Sprig 的 v2 制作目录并制作中立造型参考。",
+    "expect": "打开实际中立角色图，核对轮廓、色键和留白；确认动作提示文件齐备。此用例只验收准备和定稿。"
+  },
+  {
+    "id": "compress",
+    "entry": "draw-image-compress",
+    "prompt": "将生成的纸船插画转换为 WebP。",
+    "expect": "确认 RIFF/WEBP、尺寸和原件哈希。再次写同一路径必须失败。"
+  }
+]

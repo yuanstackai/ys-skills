@@ -1,6 +1,6 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、调研、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
+面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、调研、画图、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
 
 ## Skills 管理
 
@@ -78,6 +78,10 @@ python3 packages/scripts/link.py --bundle design-ui --into /path/to/project/.age
 - [reverse-app-extract](skills/reverse-app-extract/SKILL.md) 从获准检查的 Electron ASAR 提取资源和内嵌源映射。
 
 使用安装组合 `--bundle reverse-app` 选择这三个入口。复跑方式见[逆向评测](evals/reverse-app/README.md)。
+
+## 画图
+
+[画图编排](skills/draw-orchestrator/SKILL.md)、[流程与关系图](skills/draw-diagram/SKILL.md)、[数据可视化](skills/draw-data-visualization/SKILL.md)、[SVG 矢量资产](skills/draw-vector-asset/SKILL.md)、[单幅插画](skills/draw-illustration/SKILL.md)、[知识漫画](skills/draw-knowledge-comic/SKILL.md)、[拼豆施工图](skills/draw-bead-pattern/SKILL.md)、[Codex 宠物](skills/draw-codex-pet/SKILL.md)、[图片压缩与转换](skills/draw-image-compress/SKILL.md)。安装完整组用 `--bundle draw`，单项安装使用对应入口名。绘图依赖随任务选择，安装组合只建立入口链接。详见[产物与验收](evals/draw/README.md)。
 
 ## 安装
 

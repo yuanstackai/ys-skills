@@ -111,6 +111,22 @@
         "deploy-orchestrator",
         "deploy-release"
       ]
+    },
+    {
+      "id": "visual-assets",
+      "label": "图像与图表",
+      "description": "插画、图表、图像处理和视觉资产",
+      "skills": [
+        "draw-bead-pattern",
+        "draw-codex-pet",
+        "draw-data-visualization",
+        "draw-diagram",
+        "draw-illustration",
+        "draw-image-compress",
+        "draw-knowledge-comic",
+        "draw-orchestrator",
+        "draw-vector-asset"
+      ]
     }
   ]
 }

@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计拼豆施工图"
+  short_description: "每次出图交付含坐标、逐格色号、色卡和采购用量的完整高清PNG"
+  default_prompt: "使用 $draw-bead-pattern 根据参考素材制作拼豆施工图。每次制作或改图必须交付同版完整高清PNG原图，图内包含坐标、逐格色号、全部色卡和用量，并提供原文件下载链接与实际像素尺寸；核对预览、色号和统计一致。"

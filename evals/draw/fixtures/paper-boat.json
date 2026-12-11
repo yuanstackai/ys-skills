@@ -1,0 +1,12 @@
+{
+  "steps": [
+    "Prepare",
+    "Fold",
+    "Float"
+  ],
+  "mass_g": {
+    "A": 12,
+    "B": 19,
+    "C": 15
+  }
+}

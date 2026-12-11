@@ -1,0 +1,101 @@
+{
+  "width": 5,
+  "height": 5,
+  "grid": [
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      "H7",
+      "H7",
+      "H7",
+      null
+    ],
+    [
+      null,
+      "H7",
+      "H2",
+      "H7",
+      null
+    ],
+    [
+      null,
+      "H7",
+      "H7",
+      "H7",
+      null
+    ],
+    [
+      null,
+      null,
+      null,
+      null,
+      null
+    ]
+  ],
+  "palette": {
+    "H7": {
+      "name": "示意黑色",
+      "rgb": [
+        0,
+        0,
+        0
+      ]
+    },
+    "H2": {
+      "name": "示意白色",
+      "rgb": [
+        255,
+        255,
+        255
+      ]
+    }
+  },
+  "palette_source": {
+    "brand": "示意测试，非采购色卡",
+    "version": "test-1",
+    "approximate": true
+  },
+  "constraints": {
+    "max_colors": 2,
+    "min_margin": 1,
+    "single_piece": true,
+    "allowed_codes": [
+      "H7",
+      "H2"
+    ],
+    "protected_codes": [
+      "H2"
+    ]
+  },
+  "anchors": [
+    {
+      "name": "中心白色细节",
+      "cells": [
+        [
+          3,
+          3,
+          "H2"
+        ]
+      ]
+    }
+  ],
+  "inventory": {
+    "H7": 20,
+    "H2": 1
+  },
+  "counts": {
+    "H7": 8,
+    "H2": 1
+  },
+  "purchase_counts": {
+    "H7": 9,
+    "H2": 2
+  },
+  "total_beads": 9
+}

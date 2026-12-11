@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 宠物制作"
+  short_description: "Create and repair local Codex pets"
+  default_prompt: "Use $draw-codex-pet to create a Codex-compatible v2 pet with all standard animations and 16 look directions."

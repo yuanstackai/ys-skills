@@ -125,6 +125,22 @@
         "research-evidence-crawl",
         "research-report-synthesis"
       ]
+    },
+    {
+      "id": "draw",
+      "label": "画图 SOP 技能包",
+      "entry": "draw-orchestrator",
+      "skills": [
+        "draw-orchestrator",
+        "draw-diagram",
+        "draw-data-visualization",
+        "draw-vector-asset",
+        "draw-illustration",
+        "draw-knowledge-comic",
+        "draw-bead-pattern",
+        "draw-codex-pet",
+        "draw-image-compress"
+      ]
     }
   ]
 }
