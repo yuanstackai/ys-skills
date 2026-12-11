@@ -1,139 +1,125 @@
 # ys-skills
 
-面向 Agent 的 Skills 工具集，支持 Skills 管理与按需安装、项目 AI 能力建设、调研、X 运营、画图、技术方案、容器应用部署、前端开发、产品界面与品牌官网设计、产品立项、缺陷修复与验收、知识提取，以及应用逆向分析。
+一套按任务安装的 Agent Skills。你可以让 Agent 完成一项具体工作，比如审查一个补丁，也可以从一组技能的总入口开始，让它组织复现、修复和验收。
 
-## Skills 管理
+[按任务选技能](#按任务选技能) · [安装到项目](#安装) · [运行测试](#验证) · [完整技能索引](docs/技能分类索引.md)
 
-| Skill | 用途 |
-| --- | --- |
-| [skills-orchestrator](skills/skills-orchestrator/SKILL.md) | 组织查询、绑定、编写、审查和退役 |
-| [skills-candidates](skills/skills-candidates/SKILL.md) | 判断复用、修改或新建，以及适用载体 |
-| [skills-evidence](skills/skills-evidence/SKILL.md) | 从明确授权的材料整理脱敏证据和晋升建议 |
-| [skills-authoring](skills/skills-authoring/SKILL.md) | 编写、修改和迁移 Skill 原件 |
-| [skills-audit](skills/skills-audit/SKILL.md) | 审查触发、资源、调用链和验收边界 |
+## 按任务选技能
 
-## 项目 AI 能力建设
+表中的**任务名称**链接到该组总入口。只需要其中一步时，可以直接选用单项 Skill。`组合名` 是安装命令中 `--bundle` 的参数。
 
-[project-ai-orchestrator](skills/project-ai-orchestrator/SKILL.md) 按项目现状选择执行入口。接入或复用已选工具时用 [project-ai-tooling](skills/project-ai-tooling/SKILL.md)，首次创建项目指导文件时用 [project-ai-guidance](skills/project-ai-guidance/SKILL.md)，审查或优化现有 AGENTS.md 时用 [project-ai-rules](skills/project-ai-rules/SKILL.md)。
+### 项目与交付
 
-安装示例中的组合名换为 `--bundle project-ai` 即可选择整组。复跑步骤见[项目 AI 能力建设评测](evals/project-ai/README.md)。
+| 我想做什么 | 可以从哪一步开始 | 组合名 |
+| --- | --- | --- |
+| <a name="项目-ai-能力建设"></a>[给项目接入 AI 开发能力](skills/project-ai-orchestrator/SKILL.md) | [接入工具](skills/project-ai-tooling/SKILL.md)、[首次编写 AGENTS.md](skills/project-ai-guidance/SKILL.md)，或[整理已有规则](skills/project-ai-rules/SKILL.md) | `project-ai` |
+| <a name="产品立项"></a>[判断产品是否值得立项](skills/product-init-orchestrator/SKILL.md) | 用市场证据判断是否立项。尚缺证据时，可从[访谈提纲或小范围实验](skills/product-init-market-validation/SKILL.md)开始 | `product-init` |
+| <a name="技术方案"></a>[写客户方案或项目设计](skills/solution-orchestrator/SKILL.md) | 单独写作可产出待审稿。需要交付时，由整组核对审查回执与稿件版本 | `solution` |
+| <a name="ui-设计"></a>[设计产品界面或品牌官网](skills/design-ui-orchestrator/SKILL.md) | 从零开始可选[产品界面](skills/design-ui-visual/SKILL.md)或[品牌官网](skills/design-ui-brand/SKILL.md)。已有可预览页面可直接做[视觉验收](skills/design-ui-polish/SKILL.md) | `design-ui` |
+| <a name="前端开发"></a>[实现或维护 React 前端](skills/frontend-orchestrator/SKILL.md) | 从已确认的设计开始实现，或单独提取项目规范、整理组件与样式、适配 Ant Design、测试交互 | `frontend` |
+| <a name="bug-修复"></a>[修复并验收 Bug](skills/bugfix-orchestrator/SKILL.md) | 有故障现象就从[定位与修复](skills/bugfix-repair/SKILL.md)开始。已有补丁可直接[验收](skills/bugfix-review-commit/SKILL.md)，本地提交需单独授权 | `bugfix` |
+| <a name="容器应用部署"></a>[部署容器应用](skills/deploy-orchestrator/SKILL.md) | 启动前做 [Compose 预检](skills/deploy-compose/SKILL.md)。准备发布时，按项目手册[核对制品、授权和验收项](skills/deploy-release/SKILL.md) | `deploy` |
 
-## 知识提取
+### 调研、内容与运营
 
-[extract-knowledge-orchestrator](skills/extract-knowledge-orchestrator/SKILL.md) 根据材料和任务选择[快摘与群聊摘要](skills/extract-knowledge-digest/SKILL.md)、[精读](skills/extract-knowledge-deepread/SKILL.md)或[论文分析](skills/extract-knowledge-paper/SKILL.md)。已有笔记可直接交给[实践设计](skills/extract-knowledge-apply/SKILL.md)或[选题](skills/extract-knowledge-ideas/SKILL.md)。
+| 我想做什么 | 可以从哪一步开始 | 组合名 |
+| --- | --- | --- |
+| <a name="调研"></a>[做调研并写报告](skills/research-orchestrator/SKILL.md) | 可从 Hacker News 或本地候选中找来源。已有来源可直接采集，已有核验证据可直接成稿 | `research` |
+| <a name="知识提取"></a>[从材料中提取知识](skills/extract-knowledge-orchestrator/SKILL.md) | 按材料选[快摘与群聊摘要](skills/extract-knowledge-digest/SKILL.md)、[精读](skills/extract-knowledge-deepread/SKILL.md)或[论文分析](skills/extract-knowledge-paper/SKILL.md)。已有笔记可用于[实践设计](skills/extract-knowledge-apply/SKILL.md)或[选题](skills/extract-knowledge-ideas/SKILL.md) | `extract-knowledge` |
+| <a name="画图"></a>[画图或处理图片](skills/draw-orchestrator/SKILL.md) | 画[关系图](skills/draw-diagram/SKILL.md)、[数据图](skills/draw-data-visualization/SKILL.md)、[矢量图](skills/draw-vector-asset/SKILL.md)、[插画](skills/draw-illustration/SKILL.md)、[漫画](skills/draw-knowledge-comic/SKILL.md)、[拼豆图](skills/draw-bead-pattern/SKILL.md)或 [Codex 宠物](skills/draw-codex-pet/SKILL.md)。已有图片可直接[压缩或转码](skills/draw-image-compress/SKILL.md) | `draw` |
+| <a name="x-运营"></a>[运营 X 账号](skills/x-orchestrator/SKILL.md) | 从[搜索](skills/x-search/SKILL.md)、[原帖](skills/x-read/SKILL.md)或[时间线](skills/x-timeline/SKILL.md)进入[分析](skills/x-analysis/SKILL.md)。[发布](skills/x-publish/SKILL.md)与[互动](skills/x-engagement/SKILL.md)需对具体稿件和动作取得授权 | `x` |
 
-安装时使用 `--bundle extract-knowledge` 选择整组，也可按入口名单独安装。复跑步骤见[知识提取评测](evals/extract-knowledge/README.md)。群聊摘要使用随附的 [MIT 许可和上游署名](skills/extract-knowledge-digest/references/群聊摘要/来源说明.md)。
+### 工具维护与应用分析
 
-## 产品立项
-
-[product-init-orchestrator](skills/product-init-orchestrator/SKILL.md) 根据市场证据、已有约束和证据缺口给出立项或验证建议。只需分析给定访谈、编写访谈提纲或设计小范围实验时，可直接使用 [product-init-market-validation](skills/product-init-market-validation/SKILL.md)。
-
-在安装命令中使用 `--bundle product-init` 选择整组。安装和行为验证见[产品立项评测](evals/product-init/README.md)。
-
-## Bug 修复
-
-[bugfix-orchestrator](skills/bugfix-orchestrator/SKILL.md) 组织复现、修复和专项验收。只需定位或修复故障时，可单独使用 [bugfix-repair](skills/bugfix-repair/SKILL.md)。已有补丁可直接交给 [bugfix-review-commit](skills/bugfix-review-commit/SKILL.md) 验收；明确授权后才会执行本地提交。
-
-按下方安装步骤使用 `--bundle bugfix` 选择整组。用临时项目验证诊断、修复、只读验收及提交范围，见 [Bug 修复评测](evals/bugfix/README.md)。
-
-## 调研
-
-使用 `--bundle research` 安装六个入口，或按名称单独安装。[research-orchestrator](skills/research-orchestrator/SKILL.md) 可组织来源规划、正文核验与写作。已给定来源时可直接采集；已有合格证据时可直接成稿。来源发现支持免凭据的 Hacker News 检索和调用方提供的本地候选。安装、命令和行为用例见[调研评测](evals/research/README.md)。
-
-## 技术方案
-
-[solution-orchestrator](skills/solution-orchestrator/SKILL.md) 按读者选择客户方案或项目设计，连接取证、写作与独立审查。使用 `--bundle solution` 安装整组，也可按名称单装任一入口。独立写作可产出待审稿，整组可核验审查回执并交付当前版本。[安装与行为评测](evals/solution/README.md)
-
-## 容器应用部署
-
-用 `--bundle deploy` 安装整组，或按名称单独安装。[deploy-orchestrator](skills/deploy-orchestrator/SKILL.md) 确认目标和本次操作范围。[deploy-compose](skills/deploy-compose/SKILL.md) 检查 Compose 文件顺序、必填变量与服务就绪条件。[deploy-release](skills/deploy-release/SKILL.md) 依据项目手册核对制品、批准范围与业务验收。离线复跑见[部署行为评测](evals/deploy/README.md)。
-
-## 前端开发
-
-[frontend-orchestrator](skills/frontend-orchestrator/SKILL.md) 可从已确认的设计出发组织 React 实现与验收，也可单独做现有项目的规范提取、模块整理、组件审查、样式实现、Ant Design 适配或行为测试。安装时选择 `--bundle frontend`。扫描器和单测随提取节点提供，安装与复跑步骤见[前端评测](evals/frontend/README.md)。
-
-Ant Design 节点保留固定来源版本与 MIT 许可。[Ant Design 来源](skills/frontend-ant-design/UPSTREAM.json) · [Ant Design 许可](skills/frontend-ant-design/LICENSE)
-
-## UI 设计
-
-- [design-ui-orchestrator](skills/design-ui-orchestrator/SKILL.md) 按任务选择设计或视觉验收。
-- [design-ui-visual](skills/design-ui-visual/SKILL.md) 组织产品界面的视觉、动线、关键状态与设计交接。
-- [design-ui-brand](skills/design-ui-brand/SKILL.md) 面向官网、展示页与品牌首屏。
-- [design-ui-polish](skills/design-ui-polish/SKILL.md) 基于实际渲染审查和打磨页面。
-
-从零设计品牌官网时可直接使用 `design-ui-brand`。页面可以预览后，可把页面和要改进的部分交给 `design-ui-polish`，在相同视口对照修改前后的效果。复跑用例见 [UI 同题评测](evals/design-ui/README.md)。
-
-从仓库根目录运行以下命令可查看 UI 组合并预览安装。确认目标路径后，在最后一条命令末尾添加 `--apply` 即可安装。
-
-```sh
-python3 packages/scripts/list.py --bundle design-ui
-mkdir -p /path/to/project/.agents/skills
-python3 packages/scripts/link.py --bundle design-ui --into /path/to/project/.agents/skills
-```
-
-## 逆向应用
-
-- [reverse-app-orchestrator](skills/reverse-app-orchestrator/SKILL.md) 按问题选择分析或提取。
-- [reverse-app-analyze](skills/reverse-app-analyze/SKILL.md) 依据 REA 证据解释网页功能、应用行为和版本差异。REA 通过独立安装或连接取得。
-- [reverse-app-extract](skills/reverse-app-extract/SKILL.md) 从获准检查的 Electron ASAR 提取资源和内嵌源映射。
-
-使用安装组合 `--bundle reverse-app` 选择这三个入口。复跑方式见[逆向评测](evals/reverse-app/README.md)。
-
-## 画图
-
-[画图编排](skills/draw-orchestrator/SKILL.md)、[流程与关系图](skills/draw-diagram/SKILL.md)、[数据可视化](skills/draw-data-visualization/SKILL.md)、[SVG 矢量资产](skills/draw-vector-asset/SKILL.md)、[单幅插画](skills/draw-illustration/SKILL.md)、[知识漫画](skills/draw-knowledge-comic/SKILL.md)、[拼豆施工图](skills/draw-bead-pattern/SKILL.md)、[Codex 宠物](skills/draw-codex-pet/SKILL.md)、[图片压缩与转换](skills/draw-image-compress/SKILL.md)。安装完整组用 `--bundle draw`，单项安装使用对应入口名。绘图依赖随任务选择，安装组合只建立入口链接。详见[产物与验收](evals/draw/README.md)。
-
-## X 运营
-
-[x-orchestrator](skills/x-orchestrator/SKILL.md) 按任务选择[搜索](skills/x-search/SKILL.md)、[原帖读取](skills/x-read/SKILL.md)、[时间线](skills/x-timeline/SKILL.md)、[分析](skills/x-analysis/SKILL.md)、[发布](skills/x-publish/SKILL.md)或[互动](skills/x-engagement/SKILL.md)。安装整组选 `--bundle x`，也可按入口名单独安装。使用宿主已有的浏览器或客户端；账号、授权配置、草稿、帖子与回执保存在使用方的私有环境。发送内容须有对该稿件和动作的明确授权。[离线行为评测](evals/x/README.md)
+| 我想做什么 | 可以从哪一步开始 | 组合名 |
+| --- | --- | --- |
+| <a name="skills-管理"></a>[管理和维护 Skills](skills/skills-orchestrator/SKILL.md) | 查询、绑定或退役可从总入口开始。单项工作可选[整理授权证据](skills/skills-evidence/SKILL.md)、[判断是否值得新建](skills/skills-candidates/SKILL.md)、[编写与迁移](skills/skills-authoring/SKILL.md)或[审查现有 Skill](skills/skills-audit/SKILL.md) | `skills` |
+| <a name="逆向应用"></a>[分析已发布应用](skills/reverse-app-orchestrator/SKILL.md) | 用 [REA 分析功能与版本差异](skills/reverse-app-analyze/SKILL.md)，或从获准检查的 [Electron ASAR 提取资源和源映射](skills/reverse-app-extract/SKILL.md) | `reverse-app` |
 
 ## 安装
 
-需要 Python 3.10 或更新版本。在仓库根目录创建虚拟环境，依赖安装到 `.venv`，也适用于实施 PEP 668 的系统 Python 环境。下面使用 macOS 和 Linux 的路径。
+```mermaid
+flowchart TD
+    A{"这次需要什么？"} -->|"多个步骤"| B["选组合名"]
+    A -->|"一项具体工作"| C["选单个 Skill 名"]
+    B --> D["预览将要创建的链接"]
+    C --> D
+    D --> E["确认目标目录后，加 --apply 安装"]
+    E --> F["回到目标项目，确认 Agent 能找到入口"]
+```
+
+以下命令适用于 macOS 和 Linux。进入本仓库根目录，准备 **Python 3.10 或更新版本**。
+
+**1. 准备环境。** 使用项目虚拟环境安装依赖，也适用于启用了 PEP 668 的系统 Python。
 
 ```sh
 python3 -m venv .venv
 .venv/bin/python -m pip install -r packages/scripts/requirements-quality.txt
 .venv/bin/python packages/scripts/doctor.py
-.venv/bin/python packages/scripts/list.py --bundle skills
-
-mkdir -p /path/to/project/.agents/skills
-.venv/bin/python packages/scripts/link.py --bundle skills --into /path/to/project/.agents/skills
-.venv/bin/python packages/scripts/link.py --bundle skills --into /path/to/project/.agents/skills --apply
 ```
 
-`link.py` 默认预览。指定 `--apply` 才写入相对软链接，遇到同名冲突会报错。也可以指定一个 Skill 名称。安装后由宿主确认发现结果。
+**2. 选择并预览。** 以下示例给目标项目安装 Skills 管理组合。把 `/path/to/project` 换成你的项目路径。
+
+```sh
+dest="/path/to/project/.agents/skills"
+mkdir -p "$dest"
+.venv/bin/python packages/scripts/list.py --bundle skills
+.venv/bin/python packages/scripts/link.py --bundle skills --into "$dest"
+```
+
+**3. 确认后安装。** 在同一终端运行下方命令，然后在目标项目的 Agent 中确认能找到 `skills-orchestrator`。
+
+```sh
+.venv/bin/python packages/scripts/link.py --bundle skills --into "$dest" --apply
+```
+
+脚本创建指向本仓库的相对软链接。遇到同名冲突会停止。安装其他组合时替换 `--bundle skills` 中的组合名。只装一个入口时，把整个 `--bundle skills` 换成 Skill 名，例如 `skills-audit`。
+
+### 在非 Codex 宿主使用
+
+按宿主支持的方式发现或打开对应的 `SKILL.md`。提取证据时，可直接提供[已授权的脱敏材料](skills/skills-evidence/SKILL.md#选择证据来源)。如需读取 Codex 会话，在明确授权范围后使用[可选导出工具](skills/skills-evidence/references/codex-export.md)，导出文件放在仓库外。
 
 ### 按任务使用的可选依赖
 
-| 任务 | 所需工具 |
+| 任务 | 什么时候需要额外工具 |
 | --- | --- |
-| Codex 宠物图集与验收 | 支持 Pillow 的工作区 Python。 |
-| 静态图片压缩或转码 | WebP 优先使用 `cwebp`，其次为 ImageMagick 或 Node 的 `sharp`。PNG/JPEG 在 macOS 可使用 `sips`，其他平台使用 ImageMagick 或 `sharp`。 |
-| 容器部署预检 | 核验 Compose 配置需要 Docker CLI 和 Compose v2。实际启动容器还需要可访问的 Docker 引擎及部署授权。 |
-| Electron 归档 | 本地 Bun 或支持直接运行 TypeScript 的 Node 24。实际解包使用 `npx` 调用 `@electron/asar`，格式化另用 Prettier。离线预览只需运行时。 |
+| Codex 宠物 | 生成和验收图集需要在工作区 Python 安装 Pillow。 |
+| 图片压缩或转码 | WebP 优先使用 `cwebp`，其次为 ImageMagick 或 Node 的 `sharp`。PNG/JPEG 在 macOS 可用 `sips`，其他平台可用 ImageMagick 或 `sharp`。 |
+| 容器部署 | 配置预检需要 Docker CLI 和 Compose v2。实际启动还需要可访问的 Docker 引擎和部署授权。 |
+| 应用分析与提取 | 分析需要独立安装或连接 REA。ASAR 离线预览需要 Bun 或可直接运行 TypeScript 的 Node.js 24。实际解包通过 `npx` 调用 `@electron/asar`，格式化另用 Prettier。 |
+| X 运营 | 使用宿主已有的浏览器或客户端。账号、授权配置、草稿、帖子与回执保存在使用方的私有环境。 |
 
 ## 验证
 
-从仓库根目录运行完整的本地测试。先按上文安装校验依赖，再为绘图测试安装 Pillow。确保 PATH 中的 `node` 支持直接运行 TypeScript（推荐 Node.js 24）。
+**运行仓库测试。** 完成上面的环境准备，在 PATH 中提供支持直接运行 TypeScript 的 Node.js（推荐 24），然后在仓库根目录运行以下命令。
 
 ```sh
 .venv/bin/python -m pip install Pillow
 .venv/bin/python packages/scripts/test.py
 ```
 
-入口先检查 Skill 目录和分类索引，再按目录发现 `packages/` 和 `skills/` 下的 Python 单测（`tests/test_*.py`）及 Node 单测（`*.test.js`、`*.test.mjs`、`*.test.cjs`、`*.test.ts`）。它也运行前端样本单测、技术方案安装与过期审查回放，以及 ASAR 离线预检。某组失败时继续运行其余组，最后列出失败组并返回非零退出码。测试框架报告的跳过项保留在各组输出中。
+| 统一入口运行的检查 | 覆盖内容 |
+| --- | --- |
+| 仓库结构 | Skill 目录、分类索引与登记的一致性 |
+| 模块单测 | 自动发现 `packages/` 和 `skills/` 中的 Python 单测（`tests/test_*.py`）和 Node 单测（`*.test.js`、`*.test.mjs`、`*.test.cjs`、`*.test.ts`） |
+| 离线样例 | 前端样本单测、技术方案安装、过期审查回执拦截、ASAR 提取预检 |
 
-需要模型、浏览器回执或人工判断的行为评测按各组 `evals/<组名>/README.md` 单独运行。Bug 修复样本刻意保留失败断言，用于验证修复过程。
+某组失败后，其余组会继续运行。最后列出失败组并返回非零退出码。跳过项显示在各组输出中。
 
-## 在非 Codex 宿主使用
+**验证 Agent 的实际行为。** 需要模型、浏览器回执或人工判断时，按任务打开对应的复跑说明。Bug 修复评测里的样本故意保留失败断言，供 Agent 练习诊断和修复。
 
-使用宿主支持的方式发现或打开相应的 `SKILL.md`。查询、审查和编写可直接从目标项目开始。做证据提取时，提供已授权的脱敏项目材料或证据清单，例如两份脱敏验收记录。见 [skills-evidence 的证据入口](skills/skills-evidence/SKILL.md#选择证据来源)。
-
-有明确授权的 Codex 会话时，可使用[可选导出工具](skills/skills-evidence/references/codex-export.md)。导出文件放在仓库之外。
+| 任务方向 | 评测说明 |
+| --- | --- |
+| 项目与交付 | [项目 AI](evals/project-ai/README.md) · [产品立项](evals/product-init/README.md) · [技术方案](evals/solution/README.md) · [UI 设计](evals/design-ui/README.md) · [前端](evals/frontend/README.md) · [Bug 修复](evals/bugfix/README.md) · [部署](evals/deploy/README.md) |
+| 调研与工具 | [调研](evals/research/README.md) · [知识提取](evals/extract-knowledge/README.md) · [画图](evals/draw/README.md) · [X 运营](evals/x/README.md) · [逆向分析](evals/reverse-app/README.md) |
 
 ## 许可证
 
-本项目原创内容使用 [Apache-2.0](LICENSE) 许可证。UI 组来源和许可见 [Anthropic](skills/design-ui-brand/LICENSE.txt)、[Impeccable](skills/design-ui-polish/LICENSE)、[UI/UX Pro Max](skills/design-ui-visual/scripts/ui-ux-pro-max/LICENSE) 与[随附的 Impeccable 参考](skills/design-ui-visual/references/impeccable/LICENSE)。第三方改造部分沿用随附的许可，见 [REA](skills/reverse-app-analyze/LICENSE) 和 [Electron 提取](skills/reverse-app-extract/LICENSE)。
+原创内容采用 [Apache-2.0](LICENSE)。第三方资源的许可与署名随对应模块提供。
 
-产品立项的市场验证节点改造自 RALVY 的 `market-research-sprint`，保留其 [MIT 许可证及署名](skills/product-init-market-validation/LICENSE.txt)。
+| 模块 | 来源与许可 |
+| --- | --- |
+| UI 设计 | [Anthropic](skills/design-ui-brand/LICENSE.txt) · [Impeccable](skills/design-ui-polish/LICENSE) · [UI/UX Pro Max](skills/design-ui-visual/scripts/ui-ux-pro-max/LICENSE) · [随附的 Impeccable 参考](skills/design-ui-visual/references/impeccable/LICENSE) |
+| 前端开发 | [Ant Design 固定来源版本](skills/frontend-ant-design/UPSTREAM.json) · [MIT 许可](skills/frontend-ant-design/LICENSE) |
+| 知识提取与产品立项 | [群聊摘要的 MIT 许可和上游署名](skills/extract-knowledge-digest/references/群聊摘要/来源说明.md) · [RALVY 市场验证工具的 MIT 许可及署名](skills/product-init-market-validation/LICENSE.txt) |
+| 应用分析与提取 | [REA](skills/reverse-app-analyze/LICENSE) · [Electron 提取](skills/reverse-app-extract/LICENSE) |
